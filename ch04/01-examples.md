@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `make a difference to sb/sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `make a real difference`
@@ -23,15 +25,17 @@ A small daily review can make a real difference to fluency.
 
 **Natural example**
 
-The change looks small, but using one new chunk in every answer can make a difference.
+A ramp at the entrance would make a real difference to customers using wheelchairs.
 
-中文：变化看起来很小，但每个回答用一个新语块会起作用。
+中文：入口处增加坡道，会真正改善轮椅使用者的体验。
 
 ## 2. have an impact
 
 **Meaning:** 有影响
 
 **Pattern:** `have an impact on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,17 @@ Sleep can have an impact on memory and attention.
 
 **Natural example**
 
-The way I review has a direct impact on whether I can use a phrase later.
+The construction work will have an impact on nearby shops even if the road remains open.
 
-中文：我的复习方式会直接影响之后能不能用出短语。
+中文：即使道路保持开放，施工也会影响附近商店。
 
 ## 3. play a role
 
 **Meaning:** 发挥作用
 
 **Pattern:** `play an important role in sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,15 +79,17 @@ Active recall plays an important role in long-term memory.
 
 **Natural example**
 
-Input matters, but repeated output plays a key role in making phrases automatic.
+Price matters, but trust also plays a role when people choose a financial adviser.
 
-中文：输入很重要，但反复输出在让短语自动化方面起关键作用。
+中文：人们选择理财顾问时，价格很重要，但信任也会发挥作用。
 
 ## 4. significant impact
 
 **Meaning:** 显著影响
 
 **Pattern:** `a significant impact on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -98,40 +106,48 @@ Regular review has a significant impact on recall.
 
 **Natural example**
 
-Changing the order of exercises had a significant impact because I could no longer rely on memory of the list.
+Closing the only bridge for repairs would have a significant impact on local deliveries.
 
-中文：打乱练习顺序影响很明显，因为我不能再依赖清单顺序。
+中文：关闭唯一的桥梁进行维修，会对当地配送造成显著影响。
 
 ## 5. important role
 
 **Meaning:** 重要作用
 
-**Pattern:** `an important role in sth`
+**Pattern:** `play an important role in sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
 - `an important role in sth`
 - `play an important role`
-- `have an important role`
+- `serve an important role`
 - `an important role for sb`
 
 **Core example**
 
-Feedback has an important role in improving writing.
+Local clinics play an important role in preventive care.
 
-中文：反馈在提高写作中有重要作用。
+中文：当地诊所在预防保健中发挥重要作用。
 
 **Natural example**
 
-Examples have an important role, but they should lead to output, not replace it.
+Public libraries have an important role in giving residents access to computers and quiet space.
 
-中文：例句有重要作用，但它们应该引向输出，而不是代替输出。
+中文：公共图书馆在为居民提供电脑和安静空间方面发挥重要作用。
+
+**Usage note**
+
+The most common verb frame is `play an important role in sth`.
 
 ## 6. key factor
 
 **Meaning:** 关键因素
 
 **Pattern:** `a key factor in sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +164,17 @@ Consistency is a key factor in language learning.
 
 **Natural example**
 
-The key factor is not how many chunks I see, but how often I retrieve them.
+Reliable public transport was a key factor in our decision to move to the neighborhood.
 
-中文：关键不在于我看过多少语块，而在于我多久主动提取一次。
+中文：可靠的公共交通是我们决定搬到这个社区的关键因素。
 
 ## 7. long-term effect
 
 **Meaning:** 长期影响
 
 **Pattern:** `a long-term effect on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -173,15 +191,17 @@ Daily recall can have a long-term effect on fluency.
 
 **Natural example**
 
-The long-term effect of this practice should be that useful phrases come out faster.
+The long-term effect of untreated water damage may be far more expensive than the initial repair.
 
-中文：这种练习的长期效果应该是有用表达能更快说出来。
+中文：不处理水损的长期后果，可能远比最初维修昂贵。
 
 ## 8. negative impact
 
 **Meaning:** 负面影响
 
 **Pattern:** `a negative impact on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +218,17 @@ Too much passive review can have a negative impact on motivation.
 
 **Natural example**
 
-If the tasks are too long, they may have a negative impact because I will start avoiding them.
+Constant notifications can have a negative impact on work that requires sustained attention.
 
-中文：如果任务太长，可能产生负面影响，因为我会开始逃避。
+中文：持续不断的通知会对需要长期专注的工作产生负面影响。
 
 ## 9. effect on
 
 **Meaning:** 对……的影响
 
-**Pattern:** `the effect on sth`
+**Pattern:** `the effect of A on B / the effect on B`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -217,21 +239,27 @@ If the tasks are too long, they may have a negative impact because I will start 
 
 **Core example**
 
-I want to measure the effect on my speaking fluency.
+The new schedule had a clear effect on waiting times.
 
-中文：我想衡量这对我口语流利度的影响。
+中文：新时刻表明显影响了等待时间。
 
 **Natural example**
 
-The best way to see the effect on my speaking is to compare recordings from different weeks.
+Researchers measured the effect of street lighting on the number of evening pedestrians.
 
-中文：看它对口语的影响，最好的办法是比较不同周的录音。
+中文：研究人员测量了街道照明对夜间行人数量的影响。
+
+**Usage note**
+
+A neutral consequence. The full frame `the effect of A on B` clearly names both cause and target.
 
 ## 10. impact on
 
 **Meaning:** 对……的影响
 
-**Pattern:** `an impact on sth`
+**Pattern:** `the impact of A on B / an impact on B`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -248,15 +276,21 @@ The schedule has a clear impact on how much I remember.
 
 **Natural example**
 
-A late review still has an impact on memory, but it is weaker than a timely review.
+The report examines the impact of extreme heat on outdoor workers.
 
-中文：迟到的复习仍会影响记忆，但比及时复习弱。
+中文：这份报告研究极端高温对户外工作者的影响。
+
+**Usage note**
+
+Often suggests a noticeable or important effect; avoid using it merely to sound formal.
 
 ## 11. influence on
 
 **Meaning:** 对……的影响
 
-**Pattern:** `an influence on sth`
+**Pattern:** `the influence of A on B / an influence on B`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +307,21 @@ Daily habits have a strong influence on learning results.
 
 **Natural example**
 
-The questions I practice have an influence on the kind of English I can produce.
+Friends can have a strong influence on how teenagers spend money.
 
-中文：我练什么问题会影响我能输出什么样的英语。
+中文：朋友会对青少年的消费方式产生很大影响。
+
+**Usage note**
+
+Often describes a factor shaping behavior or outcomes over time rather than one direct event.
 
 ## 12. result of
 
 **Meaning:** ……的结果
 
 **Pattern:** `the result of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -298,15 +338,17 @@ This improvement is the result of repeated practice.
 
 **Natural example**
 
-My better fluency is not luck; it is the result of many small review sessions.
+The empty shelves were the result of a delivery delay, not unusually high demand.
 
-中文：我的流利度提高不是运气，而是许多小复习的结果。
+中文：货架空了是配送延误的结果，而不是需求异常高。
 
 ## 13. the impact of
 
 **Meaning:** ……的影响
 
 **Pattern:** `the impact of sth on sth`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -323,15 +365,17 @@ The impact of sleep on learning is easy to underestimate.
 
 **Natural example**
 
-I can understand the impact of review only if I track what I remember after several days.
+The council is studying the impact of short-term rentals on housing costs.
 
-中文：只有记录几天后记住什么，我才能理解复习的影响。
+中文：市政部门正在研究短租对住房成本的影响。
 
 ## 14. the role of
 
 **Meaning:** ……的作用
 
 **Pattern:** `the role of sth in sth`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -348,15 +392,17 @@ The role of feedback is to show me what to fix next.
 
 **Natural example**
 
-The role of examples is not to give me sentences to copy, but to show me patterns I can reuse.
+The investigation will examine the role of poor maintenance in the accident.
 
-中文：例句的作用不是给我照抄的句子，而是展示可复用的结构。
+中文：调查将研究维护不足在事故中所起的作用。
 
 ## 15. the importance of
 
 **Meaning:** ……的重要性
 
 **Pattern:** `the importance of sth`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -373,15 +419,17 @@ This exercise shows the importance of active recall.
 
 **Natural example**
 
-Forgetting the phrase after one day shows the importance of spaced review.
+The outage reminded everyone of the importance of keeping offline backups.
 
-中文：一天后忘掉短语说明间隔复习很重要。
+中文：这次停机让所有人再次意识到保留离线备份的重要性。
 
 ## 16. this suggests that
 
 **Meaning:** 这表明
 
 **Pattern:** `this suggests that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -392,21 +440,27 @@ Forgetting the phrase after one day shows the importance of spaced review.
 
 **Core example**
 
-This suggests that review should be part of the daily plan.
+The waiting list doubled; this suggests that demand has increased.
 
-中文：这表明复习应该成为每日计划的一部分。
+中文：等候名单翻了一倍，这表明需求有所增加。
 
 **Natural example**
 
-If I remember phrases better after speaking practice, this suggests that output supports memory.
+Weekend buses are consistently full; this suggests that the route needs more frequent service.
 
-中文：如果口语练习后我记得更好，这说明输出能支持记忆。
+中文：周末公交一直满员，这表明该线路需要增加班次。
+
+**Usage note**
+
+A cautious inference from evidence.
 
 ## 17. this indicates that
 
 **Meaning:** 这说明
 
 **Pattern:** `this indicates that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -417,21 +471,27 @@ If I remember phrases better after speaking practice, this suggests that output 
 
 **Core example**
 
-This indicates that the method is working.
+The warning light is flashing; this indicates that the battery is low.
 
-中文：这说明这个方法正在起作用。
+中文：警示灯正在闪烁，这说明电池电量不足。
 
 **Natural example**
 
-Fewer pauses in the recording indicate that the phrases are becoming easier to retrieve.
+Support calls fell after the instructions were rewritten; this indicates that customers can now find answers more easily.
 
-中文：录音里停顿更少，说明这些短语变得更容易提取。
+中文：说明重写后，支持电话减少了，这表明顾客现在更容易找到答案。
+
+**Usage note**
+
+Signals that evidence points to a conclusion; still allow for uncertainty when appropriate.
 
 ## 18. this implies that
 
 **Meaning:** 这意味着
 
 **Pattern:** `this implies that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -442,21 +502,27 @@ Fewer pauses in the recording indicate that the phrases are becoming easier to r
 
 **Core example**
 
-This implies that I need more output practice.
+The lock is undamaged; this implies that someone may have used a key.
 
-中文：这意味着我需要更多输出练习。
+中文：门锁没有损坏，这意味着可能有人使用了钥匙。
 
 **Natural example**
 
-If I can translate a sentence but cannot speak freely, this implies that translation alone is not enough.
+The building uses twice as much energy at night; this implies that equipment is being left on.
 
-中文：如果我能翻译句子却不能自由表达，这意味着只做翻译还不够。
+中文：大楼夜间耗能翻倍，这意味着有设备没有关闭。
+
+**Usage note**
+
+States a logical consequence that is not always said directly.
 
 ## 19. this demonstrates that
 
 **Meaning:** 这证明
 
 **Pattern:** `this demonstrates that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -467,21 +533,27 @@ If I can translate a sentence but cannot speak freely, this implies that transla
 
 **Core example**
 
-This demonstrates that small habits can change results.
+Two independent teams reproduced the error; this demonstrates that the fault is not local.
 
-中文：这证明小习惯能改变结果。
+中文：两个独立团队都复现了错误，这证明故障并非局部问题。
 
 **Natural example**
 
-My final recording demonstrates that repeated recall can improve speaking fluency.
+The evacuation took less than four minutes, and this demonstrates that the new procedure can work under pressure.
 
-中文：我的最终录音证明反复回忆能提高口语流利度。
+中文：疏散用时不到四分钟，这证明新流程在压力下可行。
+
+**Usage note**
+
+Stronger than `suggests`; use only when the evidence genuinely supports the claim.
 
 ## 20. this has implications for
 
 **Meaning:** 这对……有启示
 
 **Pattern:** `this has implications for sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -492,12 +564,17 @@ My final recording demonstrates that repeated recall can improve speaking fluenc
 
 **Core example**
 
-This has implications for how I design future practice.
+Most customers now pay by phone; this has implications for how new branches are designed.
 
-中文：这对我以后如何设计练习有启示。
+中文：大多数顾客现在用手机付款，这会影响新网点的设计方式。
 
 **Natural example**
 
-If output improves recall, this has practical implications for the way I review vocabulary.
+Younger customers rarely use cash, and this has implications for how the bank designs new branches.
 
-中文：如果输出能提高回忆，这对我复习词汇的方式有实际启示。
+中文：年轻顾客很少使用现金，这会影响银行未来网点的设计方式。
+
+## Contrast notes
+
+- `Effect` is neutral, `impact` often suggests importance, and `influence` often describes gradual shaping.
+- `Suggests`, `indicates`, `implies`, and `demonstrates` are not decorative synonyms; they express different inference strength.

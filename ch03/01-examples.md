@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `draw a conclusion from evidence`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `draw a conclusion from sth`
@@ -23,15 +25,17 @@ We should draw a conclusion from evidence, not from one example.
 
 **Natural example**
 
-After looking at my wrong-list for a week, I can draw a clear conclusion about my weakest patterns.
+It would be risky to draw a conclusion from a survey that only twelve customers completed.
 
-中文：看了一周错题表后，我能清楚判断自己最弱的结构。
+中文：根据一份只有十二位顾客填写的调查得出结论，会很冒险。
 
 ## 2. provide evidence
 
 **Meaning:** 提供证据
 
 **Pattern:** `provide evidence for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -42,15 +46,15 @@ After looking at my wrong-list for a week, I can draw a clear conclusion about m
 
 **Core example**
 
-The examples provide evidence for the usefulness of chunk practice.
+The timestamped photo provides evidence that the repair was completed.
 
-中文：这些例子为语块练习的有用性提供了证据。
+中文：带时间戳的照片证明维修已经完成。
 
 **Natural example**
 
-If I say the method works, I should provide evidence from my own writing and speaking.
+Receipts and delivery records provide evidence that the order left the warehouse on time.
 
-中文：如果我说这个方法有效，就应该从自己的写作和口语中提供证据。
+中文：收据和配送记录证明订单按时离开了仓库。
 
 ## 3. strong evidence
 
@@ -58,24 +62,26 @@ If I say the method works, I should provide evidence from my own writing and spe
 
 **Pattern:** `strong evidence for/of sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `strong evidence for sth`
 - `strong evidence of sth`
-- `give strong evidence`
+- `provide strong evidence`
 - `find strong evidence`
 
 **Core example**
 
-Repeated improvement across tasks is strong evidence that the method is working.
+A signed receipt is strong evidence that the goods were delivered.
 
-中文：多个任务中反复出现的进步有力说明这个方法有效。
+中文：签字收据是货物已经送达的有力证据。
 
 **Natural example**
 
-One good answer is encouraging, but it is not strong evidence of stable progress.
+Matching readings from three independent sensors are strong evidence that the leak is real.
 
-中文：一个好答案令人鼓舞，但还不能有力证明进步稳定。
+中文：三个独立传感器的读数一致，有力地证明泄漏确实存在。
 
 ## 4. clear evidence
 
@@ -83,30 +89,34 @@ One good answer is encouraging, but it is not strong evidence of stable progress
 
 **Pattern:** `clear evidence of sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `clear evidence of sth`
 - `clear evidence that ...`
 - `find clear evidence`
-- `show clear evidence`
+- `provide clear evidence`
 
 **Core example**
 
-There is clear evidence that I pause less when I use familiar chunks.
+The broken seal is clear evidence that the package was opened.
 
-中文：有清楚证据表明，使用熟悉语块时我停顿更少。
+中文：破损的封条清楚表明包裹被打开过。
 
 **Natural example**
 
-The recording gives clear evidence of progress because the answer is longer and less hesitant.
+Water marks on the ceiling were clear evidence of a leak above the apartment.
 
-中文：录音清楚显示了进步，因为回答更长、犹豫更少。
+中文：天花板上的水渍清楚表明楼上存在漏水。
 
 ## 5. valuable information
 
 **Meaning:** 有价值的信息
 
 **Pattern:** `valuable information about/on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +133,17 @@ The wrong-list gives me valuable information about my real weaknesses.
 
 **Natural example**
 
-A mistake is not just a failure; it can give valuable information about what to review next.
+Exit interviews can provide valuable information about why experienced employees leave.
 
-中文：错误不只是失败，它也能提供下一步复习什么的有价值信息。
+中文：离职访谈可以提供资深员工离开的重要信息。
 
 ## 6. reliable source
 
 **Meaning:** 可靠来源
 
 **Pattern:** `a reliable source of information`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +160,17 @@ A learner's dictionary is a reliable source for checking patterns.
 
 **Natural example**
 
-If I am unsure about a phrase, I should check a reliable source instead of trusting a literal translation.
+For current vaccine guidance, use a reliable source such as the local health authority.
 
-中文：如果我不确定短语用法，就应该查可靠来源，而不是相信直译。
+中文：查询最新疫苗指南时，应使用当地卫生部门等可靠来源。
 
 ## 7. evidence of
 
 **Meaning:** ……的证据
 
 **Pattern:** `evidence of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -173,15 +187,21 @@ The shorter pauses are evidence of real progress.
 
 **Natural example**
 
-My old recordings are useful because they show evidence of both progress and repeated problems.
+The damaged lock and muddy footprints were evidence of forced entry.
 
-中文：以前的录音很有用，因为它们既显示进步，也显示反复出现的问题。
+中文：损坏的门锁和泥脚印是强行闯入的证据。
+
+**Usage note**
+
+Use before a noun phrase. Use `evidence that` before a clause.
 
 ## 8. example of
 
 **Meaning:** ……的例子
 
 **Pattern:** `an example of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +218,17 @@ This sentence is a clear example of natural chunk use.
 
 **Natural example**
 
-A short answer can be a good example of progress if it uses the phrase without forcing it.
+The shared garden is a good example of residents improving a neglected public space together.
 
-中文：如果一个短回答能自然用出短语，它就是进步的好例子。
+中文：这座共享花园很好地展示了居民如何共同改善被忽视的公共空间。
 
 ## 9. based on
 
 **Meaning:** 基于
 
 **Pattern:** `be based on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -223,15 +245,21 @@ My review plan should be based on actual mistakes.
 
 **Natural example**
 
-A useful plan is based on what I failed to recall, not on what feels easy to read.
+The clinic schedules extra staff based on the number of appointments, not on guesswork.
 
-中文：有用的计划基于我回忆不出的内容，而不是读起来轻松的内容。
+中文：诊所根据预约数量安排额外人员，而不是凭感觉。
+
+**Usage note**
+
+Make the thing being based on evidence explicit; avoid a dangling opener such as `Based on the data, I think...`.
 
 ## 10. refer to
 
 **Meaning:** 指的是；参考
 
 **Pattern:** `refer to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -248,15 +276,21 @@ In this lesson, the word 'chunk' refers to a reusable expression.
 
 **Natural example**
 
-When I write my answer, I can refer to the example for structure, but I should not copy it.
+Please refer to section four of the contract before requesting an early cancellation.
 
-中文：写答案时，我可以参考例句结构，但不应该照抄。
+中文：申请提前取消前，请参考合同第四条。
+
+**Usage note**
+
+Can mean mention, direct someone to a source, or mean/denote; the context must make the sense clear.
 
 ## 11. look at
 
 **Meaning:** 看；研究
 
 **Pattern:** `look at sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +307,17 @@ Let's look at the example before we write our own sentence.
 
 **Natural example**
 
-If I look at my answers carefully, I can see which phrases are still passive.
+When we look at the budget over five years, the cheaper machine is actually more expensive.
 
-中文：如果我仔细看自己的答案，就能看出哪些短语还停留在被动认识。
+中文：把预算放到五年里看，那台较便宜的机器其实成本更高。
 
 ## 12. the fact that
 
 **Meaning:** ……这一事实
 
 **Pattern:** `the fact that + clause`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -298,15 +334,17 @@ The fact that I understand a phrase does not mean I can use it.
 
 **Natural example**
 
-The fact that I forget the phrase in speaking shows that recognition is not enough.
+The fact that the shop survived two difficult winters does not guarantee future success.
 
-中文：我说话时会忘掉短语，这说明认识还不够。
+中文：这家店熬过了两个艰难的冬天，并不保证以后一定成功。
 
 ## 13. the idea that
 
 **Meaning:** ……这个想法
 
 **Pattern:** `the idea that + clause`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -323,15 +361,17 @@ The idea that more input always leads to better output is too simple.
 
 **Natural example**
 
-This course is built on the idea that phrases become useful only after repeated output.
+The pilot challenges the idea that employees must be in the office to work effectively.
 
-中文：这套课程基于一个想法：短语只有经过反复输出才真正有用。
+中文：这项试点对员工必须到办公室才能高效工作的观点提出了挑战。
 
 ## 14. the results show that
 
 **Meaning:** 结果表明
 
 **Pattern:** `the results show that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -348,15 +388,17 @@ The results show that spaced review improves recall.
 
 **Natural example**
 
-After four review rounds, the results show that I can use more chunks without hints.
+The results show that the new bus route cut average travel time by eleven minutes.
 
-中文：四轮复习后，结果显示我能在无提示时使用更多语块。
+中文：结果显示，新公交线路让平均出行时间缩短了十一分钟。
 
 ## 15. the findings suggest that
 
 **Meaning:** 研究发现表明
 
 **Pattern:** `the findings suggest that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -373,15 +415,21 @@ The findings suggest that active recall is better than rereading.
 
 **Natural example**
 
-My small experiment is not perfect, but the findings suggest that recording answers helps fluency.
+The findings suggest that shaded streets encourage more people to walk in hot weather.
 
-中文：我的小实验并不完美，但结果表明录回答有助于流利度。
+中文：研究结果表明，有遮阴的街道会鼓励更多人在炎热天气步行。
+
+**Usage note**
+
+Usually more cautious than `the results show that`; `findings` must refer to actual analyzed evidence.
 
 ## 16. there is evidence that
 
 **Meaning:** 有证据表明
 
 **Pattern:** `there is evidence that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -398,15 +446,17 @@ There is evidence that testing yourself improves memory.
 
 **Natural example**
 
-There is evidence that I learn phrases better when I use them in answers.
+There is evidence that reminder messages reduce the number of missed clinic appointments.
 
-中文：有证据表明，我把短语用进回答里时学得更好。
+中文：有证据表明，提醒短信能减少门诊爽约。
 
 ## 17. there is little evidence that
 
 **Meaning:** 几乎没有证据表明
 
 **Pattern:** `there is little evidence that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -423,15 +473,17 @@ There is little evidence that rereading alone creates fluent speech.
 
 **Natural example**
 
-I found little evidence that copying model sentences helped me speak more naturally.
+There is little evidence that the expensive supplement improves recovery in healthy adults.
 
-中文：我几乎没发现抄模板句能让我说得更自然。
+中文：几乎没有证据表明这种昂贵补充剂能改善健康成年人的恢复。
 
 ## 18. this is supported by
 
 **Meaning:** 这得到了……支持
 
 **Pattern:** `this is supported by sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -442,21 +494,23 @@ I found little evidence that copying model sentences helped me speak more natura
 
 **Core example**
 
-This is supported by my recordings from last week.
+The route appears safer; this is supported by six months of accident data.
 
-中文：这得到了我上周录音的支持。
+中文：这条路线似乎更安全，六个月的事故数据支持这一判断。
 
 **Natural example**
 
-I feel more fluent now, and this is supported by the fact that I pause less.
+The manager argues that demand is seasonal, and this is supported by three years of sales data.
 
-中文：我现在感觉更流利，这也得到我停顿更少这一事实的支持。
+中文：经理认为需求具有季节性，三年的销售数据支持这一判断。
 
 ## 19. this is consistent with
 
 **Meaning:** 这与……一致
 
 **Pattern:** `this is consistent with sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -467,21 +521,23 @@ I feel more fluent now, and this is supported by the fact that I pause less.
 
 **Core example**
 
-This is consistent with what I noticed in my speaking practice.
+December sales rose again; this is consistent with last year's pattern.
 
-中文：这和我在口语练习中观察到的情况一致。
+中文：十二月销售额再次上升，这与去年的规律一致。
 
 **Natural example**
 
-The test result is consistent with my experience: phrases I use are easier to remember.
+The lower weekend traffic is consistent with reports from other business districts.
 
-中文：测试结果和我的经验一致：用过的短语更容易记住。
+中文：周末客流较少的情况与其他商业区的报告一致。
 
 ## 20. taken together, these findings suggest that
 
 **Meaning:** 综合来看，这些发现表明
 
 **Pattern:** `taken together, these findings suggest that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -492,12 +548,21 @@ The test result is consistent with my experience: phrases I use are easier to re
 
 **Core example**
 
-Taken together, these findings suggest that output practice is necessary.
+Complaints fell and waiting times shortened; taken together, these findings suggest that the new process is working.
 
-中文：综合来看，这些发现表明输出练习是必要的。
+中文：投诉减少且等待时间缩短；综合来看，这些发现表明新流程正在起作用。
 
 **Natural example**
 
-Taken together, these findings suggest that I should spend less time rereading and more time recalling.
+Taken together, these findings suggest that the park needs more shade, seating, and drinking water.
 
-中文：综合来看，这些发现表明我应该少花时间重读，多花时间回忆。
+中文：综合来看，这些发现表明公园需要增加遮阴、座椅和饮水设施。
+
+**Usage note**
+
+Use only after discussing multiple findings or pieces of evidence.
+
+## Contrast notes
+
+- Use `evidence of + noun` and `evidence that + clause`.
+- Claim strength rises roughly from `suggests` to `shows/demonstrates`; match the wording to the evidence.

@@ -3,44 +3,44 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: You only have 30 minutes a day for English this week. What goal would you set, and how would you know you are improving?
+Question: Two job offers expire tomorrow. Explain how you would choose with little time and incomplete information.
 
 Required chunks:
-- `make progress`
-- `set a goal`
-- `make an effort`
+- `limited time`
+- `make a decision`
+- `available resources`
 
 Your answer:
 
 
 ## Task 2
-Question: A friend says memorizing long word lists is enough. Explain your own learning approach.
+Question: You are training for a five-kilometer race. Describe a realistic plan and how you will judge improvement.
 
 Required chunks:
-- `effective method`
-- `in the long run`
-- `basic idea`
+- `set a goal`
+- `make an effort`
+- `make progress`
 
 Your answer:
 
 
 ## Task 3
-Question: Explain honestly why you want more speaking practice and where you can find chances to use English.
+Question: A workshop is producing too many faulty parts. Explain a simple improvement strategy.
 
 Required chunks:
-- `to be honest`
-- `opportunity for`
-- `interested in`
+- `pay attention`
+- `basic idea`
+- `effective method`
 
 Your answer:
 
 
 ## Task 4
-Question: Your study time is short and your mistakes repeat. How would you decide what to practice first?
+Question: Your neighborhood has an empty room that could be used for evening classes. Explain why the idea interests you.
 
 Required chunks:
-- `focus on`
-- `pay attention`
-- `limited time`
+- `opportunity for`
+- `interested in`
+- `need for`
 
 Your answer:

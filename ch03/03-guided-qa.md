@@ -3,44 +3,44 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: You want to prove that your speaking improved. What evidence would you collect and how would you use it?
+Question: A report quotes a dramatic number from an unknown website. Explain how you would verify it.
 
 Required chunks:
-- `clear evidence`
+- `reliable source`
+- `based on`
+- `refer to`
+
+Your answer:
+
+
+## Task 2
+Question: A shop says its new layout increased sales after one busy weekend. Explain what would justify that claim.
+
+Required chunks:
+- `strong evidence`
 - `draw a conclusion`
 - `provide evidence`
 
 Your answer:
 
 
-## Task 2
-Question: A classmate quotes a phrase from an unknown website. Explain how you would check it.
-
-Required chunks:
-- `refer to`
-- `based on`
-- `reliable source`
-
-Your answer:
-
-
 ## Task 3
-Question: Use your wrong-list as data. What does it show about your learning?
+Question: You are reviewing six months of maintenance records. Explain how they could reveal a recurring fault.
 
 Required chunks:
-- `evidence of`
-- `valuable information`
 - `the fact that`
+- `look at`
+- `evidence of`
 
 Your answer:
 
 
 ## Task 4
-Question: Summarize the result of a small practice experiment in an academic tone.
+Question: A city wants to know whether a trial bus lane worked. Explain what information and comparison would be useful.
 
 Required chunks:
-- `taken together, these findings suggest that`
-- `the findings suggest that`
-- `the results show that`
+- `clear evidence`
+- `valuable information`
+- `example of`
 
 Your answer:

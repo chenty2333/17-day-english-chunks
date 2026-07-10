@@ -3,29 +3,29 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: Give an honest assessment of your current speaking weakness.
+Question: You suspect two equipment failures have the same cause but do not yet have proof. Explain your position.
 
 Required chunks:
+- `familiar with`
+- `certain about`
 - `related to`
-- `concerned about`
-- `at least`
 
 Your answer:
 
 
 ## Task 2
-Question: You are not sure whether a phrase is formal or casual. Explain how you would handle it.
+Question: A dangerous crossing has caused several near misses. Explain the community response you would expect.
 
 Required chunks:
-- `as far as I know`
-- `certain about`
-- `as far as I can tell`
+- `concerned about`
+- `awareness of`
+- `care about`
 
 Your answer:
 
 
 ## Task 3
-Question: Explain how your view of mistakes has changed.
+Question: Your first public event went badly. Explain how you would think about the experience without pretending it was a success.
 
 Required chunks:
 - `attitude toward`
@@ -36,11 +36,11 @@ Your answer:
 
 
 ## Task 4
-Question: Respond to someone who says recording yourself is awkward and unnecessary.
+Question: A company known for excellent service receives many complaints after outsourcing support. Assess the situation.
 
 Required chunks:
-- `it depends`
-- `you could say that`
-- `to be fair`
+- `believe in`
+- `complain about`
+- `famous for`
 
 Your answer:

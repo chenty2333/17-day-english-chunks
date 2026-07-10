@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `take a short break`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `take a short break`
@@ -23,15 +25,17 @@ You should take a break after studying for an hour.
 
 **Natural example**
 
-If I feel stuck, I can take a short break and then try the recall task again.
+We have been arguing in circles for an hour; let us take a short break and come back with two options.
 
-中文：如果我卡住了，可以短暂休息一下，然后再做回忆任务。
+中文：我们已经绕圈争论了一小时，先短暂休息，再带着两个方案回来。
 
 ## 2. wide range
 
 **Meaning:** 广泛范围
 
 **Pattern:** `a wide range of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,21 @@ The course covers a wide range of topics.
 
 **Natural example**
 
-A useful chunk should work across a wide range of everyday topics.
+The market sells a wide range of regional foods, not just products made for tourists.
 
-中文：有用的语块应该能用于很多日常话题。
+中文：这个市场出售各种地方食品，不只是面向游客的商品。
+
+**Usage note**
+
+In normal use, train the full frame `a wide range of + plural/uncountable noun`.
 
 ## 3. you know
 
 **Meaning:** 你知道；口语填充
 
 **Pattern:** `you know, + shared idea`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -73,15 +83,21 @@ Speaking practice is hard at first, you know.
 
 **Natural example**
 
-I still pause a lot, you know, but at least I keep speaking.
+The flat is small, you know, but the park outside makes it feel less crowded.
 
-中文：你知道，我还是会停顿很多，但至少能继续说下去。
+中文：你也知道，这套房虽然小，但外面的公园让它没那么拥挤。
+
+**Usage note**
+
+A spoken discourse marker. Use sparingly; it can seek shared understanding or hold the floor.
 
 ## 4. kind of
 
 **Meaning:** 有点；某种程度上
 
 **Pattern:** `kind of + adjective`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -98,15 +114,21 @@ This exercise is kind of difficult at first.
 
 **Natural example**
 
-Recording myself feels kind of awkward, but it shows me problems I would otherwise miss.
+I was kind of surprised that the cheaper chair was much more comfortable.
 
-中文：录自己声音有点别扭，但它能显示我原本会错过的问题。
+中文：更便宜的椅子舒服得多，这让我有点意外。
+
+**Usage note**
+
+Informal softener meaning `somewhat`; do not use it as a general formal-writing connector.
 
 ## 5. sort of
 
 **Meaning:** 有点；某种程度上
 
 **Pattern:** `sort of + adjective`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -123,15 +145,21 @@ The answer is sort of correct, but it sounds unnatural.
 
 **Natural example**
 
-I sort of understand the phrase, but I cannot use it quickly yet.
+I sort of understand why they changed the route, but the new stop is still inconvenient.
 
-中文：我大概理解这个短语，但还不能快速用出来。
+中文：我大致理解他们为什么改路线，但新站点还是不方便。
+
+**Usage note**
+
+Informal and close to `kind of`; it can also mean `a type of` in a different structure.
 
 ## 6. pretty much
 
 **Meaning:** 差不多；基本上
 
-**Pattern:** `pretty much + clause/adjective`
+**Pattern:** `pretty much + verb/adjective / pretty much the same`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -148,15 +176,21 @@ I pretty much understand the idea now.
 
 **Natural example**
 
-The structure is pretty much clear, but I still need practice using it.
+The kitchen is pretty much finished; only the cabinet handles are missing.
 
-中文：结构基本清楚了，但我还需要练习使用它。
+中文：厨房基本完工了，只差橱柜把手。
+
+**Usage note**
+
+Informal and usually means `almost/completely in practical terms`: `pretty much finished`, not `pretty much clear`.
 
 ## 7. more or less
 
 **Meaning:** 差不多
 
 **Pattern:** `more or less`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -173,15 +207,21 @@ The two methods are more or less the same.
 
 **Natural example**
 
-My first answer was more or less correct, but the wording was not natural.
+The two quotes are more or less the same once delivery and installation are included.
 
-中文：我的第一个答案大体正确，但措辞不自然。
+中文：把配送和安装算进去后，两份报价差不多。
+
+**Usage note**
+
+Means approximately or nearly; common with `the same`, `finished`, and quantities.
 
 ## 8. if that makes sense
 
 **Meaning:** 如果这样说得通
 
 **Pattern:** `if that makes sense`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -198,15 +238,21 @@ I try to learn phrases in groups, if that makes sense.
 
 **Natural example**
 
-I want the phrase to feel available, not just familiar, if that makes sense.
+I want the room to feel calm rather than empty, if that makes sense.
 
-中文：我想让短语变得随时可用，而不只是熟悉，如果这样说得通的话。
+中文：我希望房间给人安静而不是空荡的感觉，不知道这样说清不清楚。
+
+**Usage note**
+
+Spoken softener used after an explanation, not evidence that the explanation is correct.
 
 ## 9. the thing is
 
 **Meaning:** 问题是；关键是
 
 **Pattern:** `the thing is, + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -223,15 +269,17 @@ The thing is, I understand the phrase but forget to use it.
 
 **Natural example**
 
-The thing is, I do not need harder material; I need harder retrieval.
+The thing is, the earlier train is cheaper but leaves before the subway starts running.
 
-中文：问题是，我不需要更难的材料，而需要更难的提取练习。
+中文：问题是，早班火车虽然便宜，却在地铁开始运营前就发车了。
 
 ## 10. the point is
 
 **Meaning:** 重点是
 
 **Pattern:** `the point is that + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -248,15 +296,17 @@ The point is that you need active recall.
 
 **Natural example**
 
-The point is not to finish the file quickly; the point is to make the chunks usable.
+The point is not that every meeting is useless; it is that this decision does not need twelve people.
 
-中文：重点不是快速完成文件，而是让语块变得可用。
+中文：重点不是所有会议都没用，而是这个决定不需要十二个人参加。
 
 ## 11. what I'm trying to say is
 
 **Meaning:** 我想说的是
 
 **Pattern:** `what I'm trying to say is that + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -273,15 +323,17 @@ What I'm trying to say is that output matters.
 
 **Natural example**
 
-What I'm trying to say is that I need a system that forces me to use the phrases.
+What I'm trying to say is that the neighborhood needs affordable shops as well as new apartments.
 
-中文：我想说的是，我需要一个逼我使用短语的系统。
+中文：我想说的是，这个社区既需要新公寓，也需要价格亲民的商店。
 
 ## 12. I was wondering if
 
 **Meaning:** 我想知道是否
 
 **Pattern:** `I was wondering if + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -298,15 +350,21 @@ I was wondering if you could give me feedback.
 
 **Natural example**
 
-I was wondering if you could point out the phrases that sound unnatural.
+I was wondering if you could send the full quote before we approve the repair.
 
-中文：我想请你指出哪些短语听起来不自然。
+中文：我想请您在我们批准维修前发来完整报价。
+
+**Usage note**
+
+A polite indirect request. In speech and email, follow it with a complete clause.
 
 ## 13. do you happen to know
 
 **Meaning:** 你是否碰巧知道
 
 **Pattern:** `do you happen to know + wh-/if clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -323,15 +381,17 @@ Do you happen to know how to use this phrase?
 
 **Natural example**
 
-Do you happen to know whether this expression sounds too formal in conversation?
+Do you happen to know whether the last ferry accepts bicycles?
 
-中文：你知道这个表达在对话里会不会太正式吗？
+中文：你碰巧知道末班渡轮能不能带自行车吗？
 
 ## 14. that makes sense
 
 **Meaning:** 说得通；有道理
 
 **Pattern:** `that makes sense`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -348,15 +408,17 @@ That makes sense because review strengthens memory.
 
 **Natural example**
 
-That makes sense: if I never use the phrase, I cannot expect it to appear in speech.
+That makes sense. If the part is made overseas, a two-week delay is understandable.
 
-中文：这很合理：如果我从不用这个短语，就不能指望说话时它会出现。
+中文：这就说得通了。如果零件在海外生产，延误两周可以理解。
 
 ## 15. this highlights the importance of
 
 **Meaning:** 这凸显了……的重要性
 
 **Pattern:** `this highlights the importance of sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -367,21 +429,23 @@ That makes sense: if I never use the phrase, I cannot expect it to appear in spe
 
 **Core example**
 
-This highlights the importance of spaced review.
+The backup failed during the outage; this highlights the importance of testing recovery procedures.
 
-中文：这凸显了间隔复习的重要性。
+中文：停机期间备份恢复失败，这凸显了测试恢复流程的重要性。
 
 **Natural example**
 
-Forgetting a phrase after one day highlights the importance of reviewing it before it disappears.
+The failed backup highlights the importance of testing recovery procedures, not merely creating them.
 
-中文：一天后忘记短语凸显了在它消失前复习的重要性。
+中文：备份恢复失败凸显了测试恢复流程的重要性，而不只是建立流程。
 
 ## 16. this raises the question of
 
 **Meaning:** 这提出了……的问题
 
 **Pattern:** `this raises the question of sth/wh-clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -392,21 +456,23 @@ Forgetting a phrase after one day highlights the importance of reviewing it befo
 
 **Core example**
 
-This raises the question of how often students should review.
+Night buses are consistently full; this raises the question of whether service ends too early.
 
-中文：这提出了学生应该多久复习一次的问题。
+中文：夜间公交持续满员，这让人怀疑收班时间是否太早。
 
 **Natural example**
 
-If I forget most phrases after two days, this raises the question of whether my review interval is too long.
+Half the survey responses were incomplete; this raises the question of whether the form was too long.
 
-中文：如果两天后忘掉大多数短语，这就提出了复习间隔是否太长的问题。
+中文：一半问卷没有填完，这让人怀疑表格是否过长。
 
 ## 17. this is due to
 
 **Meaning:** 这是由于
 
 **Pattern:** `this is due to sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -417,21 +483,27 @@ If I forget most phrases after two days, this raises the question of whether my 
 
 **Core example**
 
-This is due to poor planning.
+The north room is colder; this is due to a poorly sealed window.
 
-中文：这是由于计划不好。
+中文：北侧房间更冷，这是由于窗户密封不严。
 
 **Natural example**
 
-My hesitation is mainly due to slow recall, not a lack of ideas.
+The higher winter bill is mainly due to heating, not an increase in appliance use.
 
-中文：我的犹豫主要是由于回忆慢，而不是没有想法。
+中文：冬季账单较高主要是因为取暖，而不是电器使用增加。
+
+**Usage note**
+
+Follow with a noun phrase: `due to poor drainage`. Use `because + clause` for a full clause.
 
 ## 18. this is likely to
 
 **Meaning:** 这很可能
 
 **Pattern:** `this is likely to do sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -442,21 +514,23 @@ My hesitation is mainly due to slow recall, not a lack of ideas.
 
 **Core example**
 
-This is likely to improve your confidence.
+The missing guardrail needs replacement; this is likely to delay the reopening.
 
-中文：这很可能会提高你的自信。
+中文：缺失的护栏需要更换，这很可能推迟重新开放。
 
 **Natural example**
 
-A short daily recording is likely to improve my speaking confidence over time.
+The bridge will be reduced to one lane, and this is likely to cause delays during the morning rush.
 
-中文：每天短录音很可能会逐渐提高我的口语自信。
+中文：桥梁将缩减为单车道，这很可能导致早高峰延误。
 
 ## 19. this may lead to
 
 **Meaning:** 这可能导致
 
 **Pattern:** `this may lead to sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -467,21 +541,23 @@ A short daily recording is likely to improve my speaking confidence over time.
 
 **Core example**
 
-This may lead to better long-term memory.
+The full price appears only at checkout; this may lead to abandoned orders.
 
-中文：这可能带来更好的长期记忆。
+中文：完整价格到结账时才出现，这可能导致顾客放弃订单。
 
 **Natural example**
 
-Using chunks in real answers may lead to faster recall in conversation.
+Customers cannot see the full price until checkout, and this may lead to abandoned orders.
 
-中文：在真实回答中使用语块可能会让对话中的回忆更快。
+中文：顾客到结账时才看到完整价格，这可能导致他们放弃订单。
 
 ## 20. further research is needed to
 
 **Meaning:** 需要进一步研究来
 
 **Pattern:** `further research is needed to do sth`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -492,12 +568,21 @@ Using chunks in real answers may lead to faster recall in conversation.
 
 **Core example**
 
-Further research is needed to test this method.
+Further research is needed to understand how microplastics affect soil health.
 
-中文：需要进一步研究来测试这个方法。
+中文：还需要进一步研究，以了解微塑料如何影响土壤健康。
 
 **Natural example**
 
-Further research is needed to know whether the same schedule works for advanced learners.
+Further research is needed to determine whether the improvement lasts beyond the six-month trial.
 
-中文：需要进一步研究来了解同样安排是否适合高级学习者。
+中文：还需要进一步研究，以确定这种改善能否持续到六个月试验之后。
+
+**Usage note**
+
+Use when a real evidence gap remains; avoid adding it automatically to every conclusion.
+
+## Contrast notes
+
+- `Kind of` and `sort of` soften; `pretty much` means nearly in practical terms; `more or less` means approximately.
+- Keep conversational repair phrases in speech and evidence-summary bundles in formal writing unless the genre deliberately mixes them.

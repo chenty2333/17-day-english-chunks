@@ -9,7 +9,7 @@ Use this file only for preview. Do not treat it as the main exercise.
 | 3 | `you know` | 你知道；口语填充 | you know, + shared idea |
 | 4 | `kind of` | 有点；某种程度上 | kind of + adjective |
 | 5 | `sort of` | 有点；某种程度上 | sort of + adjective |
-| 6 | `pretty much` | 差不多；基本上 | pretty much + clause/adjective |
+| 6 | `pretty much` | 差不多；基本上 | pretty much + verb/adjective / pretty much the same |
 | 7 | `more or less` | 差不多 | more or less |
 | 8 | `if that makes sense` | 如果这样说得通 | if that makes sense |
 | 9 | `the thing is` | 问题是；关键是 | the thing is, + clause |

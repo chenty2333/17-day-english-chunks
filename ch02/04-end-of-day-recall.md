@@ -4,33 +4,33 @@ Do this several hours after the main lesson. Do not look at `00-new-list.md` or 
 
 ## Part A - Chinese cue to English chunk
 
-1. 严重问题（形容词+名词）: 
-2. 采取行动（动词+名词）: 
-3. ……的解决方案（名词+介词）: 
-4. 处理（动词+介词）: 
-5. 调查（动词+介词）: 
-6. 面对挑战（动词+名词）: 
-7. ……的原因（名词+介词）: 
-8. 准备好（形容词+介词）: 
-9. 这可以由……解释（学术写作块）: 
-10. ……的问题（名词+介词）: 
-11. 犯错误（动词+名词）: 
-12. 常见错误（形容词+名词）: 
-13. 主要问题（形容词+名词）: 
-14. 害怕（形容词+介词）: 
-15. 真实问题（形容词+名词）: 
-16. 实用解决方案（形容词+名词）: 
-17. 短期解决方案（形容词+名词）: 
-18. 解决问题（动词+名词）: 
-19. 导致（动词+介词）: 
-20. ……的原因（名词+介词）: 
+1. 严重问题（形容词+名词）:
+2. 采取行动（动词+名词）:
+3. ……的解决方案（名词+介词）:
+4. 处理（动词+介词）:
+5. 调查（动词+介词）:
+6. 面对挑战（动词+名词）:
+7. ……的原因（名词+介词）:
+8. 准备好（形容词+不定式）:
+9. 这可以由……解释（学术写作块）:
+10. ……的问题（名词+介词）:
+11. 犯错误（动词+名词）:
+12. 常见错误（形容词+名词）:
+13. 主要问题（形容词+名词）:
+14. 害怕（形容词+介词）:
+15. 真实问题（形容词+名词）:
+16. 实用解决方案（形容词+名词）:
+17. 短期解决方案（形容词+名词）:
+18. 解决问题（动词+名词）:
+19. 导致（动词+介词）:
+20. ……的原因（名词+介词）:
 
 ## Part B - Complete the sentence
 
 1. I need to _____ why I keep using the wrong preposition.
 2. Memorizing a model answer is only a _____.
 3. A _____ is to memorize a phrase without learning its pattern.
-4. _____ a lack of active recall.
+4. The battery failed early; _____ the extreme cold.
 5. If a method is not working, I need to _____ instead of complaining.
 6. I need to _____ my repeated mistakes one by one.
 7. Lack of review can become a _____ after a few days.

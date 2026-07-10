@@ -1,35 +1,33 @@
 # ch07 Speaking and Writing Output - 资源、机会与依赖
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about how to use resources.
-Situation: You are explaining why you should use existing resources better before looking for new materials.
+Topic: choosing resources under uncertainty.
+Situation: Explain how you would prepare for a long rural trip without depending on one source of information or payment.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `available to`
-- `a wide range of`
-- `access to`
+- `one of the most`
+- `look for`
 - `depend on`
-- `take advantage of`
+- `rely on`
 
 ## Writing
-Write 80-120 words about how to use resources.
-Situation: Write a practical plan for using your available resources over the next week without depending on new materials.
+Situation: Write an 80-120 word description of how a public library serves different groups and how its design affects use.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `available to`
+- `a number of`
+- `the extent to which`
+- `the way in which`
 - `a wide range of`
-- `access to`
-- `depend on`
-- `take advantage of`

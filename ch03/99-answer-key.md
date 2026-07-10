@@ -2,52 +2,78 @@
 
 ## 02-guided-cn-en
 
-1. Taken together, these findings suggest that I should reread less and recall more.
-2. I should provide evidence from my own output if I want to show that the method works.
-3. There is little evidence that copying example sentences improves my speaking.
-4. One good answer is not strong evidence; I need to perform better several times.
-5. When I look at my answers carefully, I can see which phrases I still cannot use actively.
-6. Old recordings give evidence of both improvement and remaining problems.
-7. I can refer to the example for structure, but I should not copy it.
-8. The fact that I can understand the phrase but cannot say it shows that recognition is not enough.
-9. A mistake can provide valuable information about what I should practice next.
-10. This is consistent with my experience: phrases I have used are easier to remember.
-11. My review should be based on what I failed to recall, not on what feels easy.
-12. The results show that I can recall more chunks without hints after four review rounds.
-13. The recording gives clear evidence that I pause less than I did last week.
-14. There is evidence that using chunks in answers is more effective than only reading examples.
-15. My improvement is supported by the recordings, where I pause less than before.
-16. After reviewing this week's mistakes, I can draw a conclusion about my weakest area.
-17. The course is based on the idea that output turns chunks into usable language.
-18. The findings suggest that recording short answers helps my fluency.
-19. When I am unsure about usage, I should check a reliable source instead of guessing.
-20. This answer is a good example of progress because the chunk sounds natural.
+These are model answers, not the only possible translations.
+
+1. **Taken together, these findings suggest that** the product instructions need to be simplified.
+2. You need to **provide evidence** for the expense claim, not just an explanation.
+3. **There is little evidence that** longer meetings lead to better decisions.
+4. A month of higher foot traffic is **stronger evidence** of demand than a long line on opening day.
+5. **Look at** last year's electricity bills before deciding whether the new air conditioner saves energy.
+6. Three quarters of rising orders are **evidence of** a market recovery.
+7. **Refer to** the legend in the lower-right corner to see what the dotted line means.
+8. **The fact that** all three candidates rejected the job suggests that the offer may need to change.
+9. Maintenance records contain **valuable information** about which parts fail first.
+10. The temperature change **is consistent with** earlier records of the equipment overheating.
+11. The decision to replace the pipe should be **based on** the inspection results, not its age alone.
+12. The **trial results show that** most customers prefer the self-service refund option.
+13. Six months of data provide **clear evidence** that congestion is worse during the morning rush.
+14. **There is evidence that** accidents on the road decreased after the lighting was improved.
+15. We believe the new signs are easier to understand, and this **is supported by** the user tests.
+16. We cannot **draw a conclusion** about the better design after only one day of testing.
+17. The data do not support **the idea that** adding lanes will always reduce congestion.
+18. The **interview findings suggest that** flexible schedules matter more to employees than free snacks.
+19. Check the last train in an official timetable rather than relying on an un**reliable source**.
+20. The payment screen is a clear **example of** simple design because it uses few steps and clear instructions.
 
 ## 03-guided-qa
 
 ### Task 1
-No single fixed answer. Check:
-- The answer directly responds to: You want to prove that your speaking improved. What evidence would you collect and how would you use it?
-- It uses all required chunks: clear evidence, draw a conclusion, provide evidence
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+I would **refer to** the original study rather than repeat the website's summary. Any claim in my report should be **based on** data from a **reliable source** with a clear method.
+
+**Check**
+
+- Directly answers: A report quotes a dramatic number from an unknown website. Explain how you would verify it.
+- Uses all required chunks: reliable source, based on, refer to.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 2
-No single fixed answer. Check:
-- The answer directly responds to: A classmate quotes a phrase from an unknown website. Explain how you would check it.
-- It uses all required chunks: refer to, based on, reliable source
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+The shop should **provide evidence** from several comparable weeks, not one holiday weekend. A sustained increase would be **strong evidence**, but I would still avoid **drawing a conclusion** until seasonal effects were considered.
+
+**Check**
+
+- Directly answers: A shop says its new layout increased sales after one busy weekend. Explain what would justify that claim.
+- Uses all required chunks: strong evidence, draw a conclusion, provide evidence.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 3
-No single fixed answer. Check:
-- The answer directly responds to: Use your wrong-list as data. What does it show about your learning?
-- It uses all required chunks: evidence of, valuable information, the fact that
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+I would **look at** when and where each failure occurred. **The fact that** five faults followed heavy rain would be **evidence of** a sealing problem rather than random wear.
+
+**Check**
+
+- Directly answers: You are reviewing six months of maintenance records. Explain how they could reveal a recurring fault.
+- Uses all required chunks: the fact that, look at, evidence of.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 4
-No single fixed answer. Check:
-- The answer directly responds to: Summarize the result of a small practice experiment in an academic tone.
-- It uses all required chunks: taken together, these findings suggest that, the findings suggest that, the results show that
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+Travel times before and after the change would provide **valuable information**. One unusually fast day is only an **example of** possible improvement; several months of consistent results would be **clear evidence**.
+
+**Check**
+
+- Directly answers: A city wants to know whether a trial bus lane worked. Explain what information and comparison would be useful.
+- Uses all required chunks: clear evidence, valuable information, example of.
+- Connects the ideas instead of giving three separate definitions.
 
 ## 04-end-of-day-recall
 
@@ -76,31 +102,44 @@ No single fixed answer. Check:
 
 ### Part B
 
-1. Taken together, these findings suggest that output practice is necessary.
-2. We should draw a conclusion from evidence, not from one example.
-3. Repeated improvement across tasks is strong evidence that the method is working.
-4. The wrong-list gives me valuable information about my real weaknesses.
-5. The shorter pauses are evidence of real progress.
-6. This is supported by my recordings from last week.
-7. There is little evidence that rereading alone creates fluent speech.
-8. A learner's dictionary is a reliable source for checking patterns.
-9. My review plan should be based on actual mistakes.
-10. Let's look at the example before we write our own sentence.
+1. Complaints fell and waiting times shortened; **taken together, these findings suggest that** the new process is working.
+2. We should **draw a conclusion** from evidence, not from one example.
+3. A signed receipt is **strong evidence** that the goods were delivered.
+4. The wrong-list gives me **valuable information** about my real weaknesses.
+5. The shorter pauses are **evidence of** real progress.
+6. The route appears safer; this **is supported by** six months of accident data.
+7. **There is little evidence that** rereading alone creates fluent speech.
+8. A learner's dictionary is a **reliable source** for checking patterns.
+9. My review plan should be **based on** actual mistakes.
+10. Let's **look at** the example before we write our own sentence.
 
 ### Part C
 
-1. The recording gives clear evidence that I pause less than I did last week.
-2. When I look at my answers carefully, I can see which phrases I still cannot use actively.
-3. The results show that I can recall more chunks without hints after four review rounds.
-4. I should provide evidence from my own output if I want to show that the method works.
-5. The fact that I can understand the phrase but cannot say it shows that recognition is not enough.
-6. There is evidence that using chunks in answers is more effective than only reading examples.
-7. One good answer is not strong evidence; I need to perform better several times.
-8. Taken together, these findings suggest that I should reread less and recall more.
+1. The recording gives **clear evidence** that I pause less than I did last week.
+2. When I **look at** my answers carefully, I can see which phrases I still cannot use actively.
+3. **The results show that** I can recall more chunks without hints after four review rounds.
+4. I should **provide evidence** from my own output if I want to show that the method works.
+5. **The fact that** I can understand the phrase but cannot say it shows that recognition is not enough.
+6. **There is evidence that** using chunks in answers is more effective than only reading examples.
+7. One good answer is not **strong evidence**; I need to perform better several times.
+8. **Taken together, these findings suggest that** I should reread less and recall more.
 
 ## 05-speaking-writing-output
 
-No single fixed answer. Check: clear meaning, required chunks used naturally, no Chinese word order.
+### Speaking model
+
+We tested **the idea that** a single visible queue would feel fairer than separate lines. **The results show that** complaints fell during the two-week pilot. **There is evidence that** waiting also became more predictable, and this **is supported by** timestamp data from the service desks. However, the pilot covered only quiet weekdays, so we still need a weekend test.
+
+### Writing model
+
+**The findings suggest that** text reminders reduced missed appointments, especially among first-time visitors. **There is little evidence that** adding a second reminder produced any further improvement. This **is consistent with** staff reports that one clear message was usually enough. **Taken together, these findings suggest that** the clinic should keep the first reminder, remove the duplicate message, and test whether sending it at a different time helps the remaining patients. The next test should record appointment type and message timing so the clinic can identify who benefits.
+
+### Self-check
+
+- The answer fits the stated audience, purpose, and register.
+- Every required chunk is grammatical and contributes real meaning.
+- The speaking second take improves one problem without becoming a memorized script.
+- The writing revision improves clarity rather than merely adding another chunk.
 
 ## 06-review
 
@@ -129,9 +168,9 @@ No single fixed answer. Check: clear meaning, required chunks used naturally, no
 
 ### D1 ch02 Part B
 
-1. Skipping review may save time today, but it can result in forgetting tomorrow.
-2. The solution to this problem is not rereading, but recalling without hints.
-3. The real problem is not a lack of material, but a lack of active recall.
-4. A common mistake I made was understanding a phrase but never using it in my own sentence.
-5. I cannot avoid speaking just because I am afraid of making mistakes.
-6. Collecting more material without output has become a serious issue.
+1. Skipping review may feel efficient today, but it often **results in** forgetting tomorrow.
+2. The **solution to** this problem is not more reading; it is more recall.
+3. Once I identified the **real problem**, the practice became much more focused.
+4. I used to repeat a **common mistake**: I understood the phrase but never used it in my own answer.
+5. If I am too **afraid of** sounding awkward, I will never get enough speaking practice.
+6. If I keep collecting material without using it, the backlog becomes a **serious issue**.

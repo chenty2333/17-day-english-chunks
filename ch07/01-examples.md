@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `take advantage of sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `take advantage of resources`
@@ -23,15 +25,21 @@ You should take advantage of online resources.
 
 **Natural example**
 
-I do not need more materials; I need to take advantage of the resources I already have.
+Small businesses can take advantage of the shared workshop without buying expensive equipment.
 
-中文：我不需要更多材料；我需要利用好已有资源。
+中文：小企业可以利用共享工坊，不必购买昂贵设备。
+
+**Usage note**
+
+Usually means use an opportunity or resource well; with a person as the object, it can mean exploit them.
 
 ## 2. take notes
 
 **Meaning:** 做笔记
 
 **Pattern:** `take notes during sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +56,17 @@ I take notes during lectures so that I can review them later.
 
 **Natural example**
 
-When I take notes, I write down usable patterns, not just single words.
+During the inspection, Lina took notes on every fault and photographed the damaged parts.
 
-中文：做笔记时，我记可用结构，而不只是单词。
+中文：检查期间，莉娜记下了每个故障，并拍摄了损坏的零件。
 
 ## 3. access to
 
 **Meaning:** 获得；使用……的机会
 
 **Pattern:** `access to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,9 +83,9 @@ Students need access to reliable learning materials.
 
 **Natural example**
 
-Having access to examples is useful, but it does not replace output practice.
+Residents without a car need reliable access to clinics, shops, and public services.
 
-中文：能接触到例句很有用，但不能替代输出练习。
+中文：没有汽车的居民需要可靠地使用诊所、商店和公共服务。
 
 ## 4. benefit of
 
@@ -83,12 +93,14 @@ Having access to examples is useful, but it does not replace output practice.
 
 **Pattern:** `the benefit of sth/doing sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `the benefit of sth`
 - `the benefit of doing sth`
 - `one major benefit of sth`
-- `get the benefit of sth`
+- `enjoy the benefit of sth`
 
 **Core example**
 
@@ -98,15 +110,17 @@ One benefit of reading aloud is better pronunciation.
 
 **Natural example**
 
-The real benefit of recall practice is that it shows what I can use without help.
+One benefit of a smaller apartment is that it costs less to heat in winter.
 
-中文：回忆练习的真正好处是它能显示我不靠帮助时能用什么。
+中文：小户型的一个好处是冬季取暖成本较低。
 
 ## 5. increase in
 
 **Meaning:** ……的增加
 
 **Pattern:** `an increase in sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +137,17 @@ There was an increase in student participation.
 
 **Natural example**
 
-After I started recording answers, I noticed an increase in the number of chunks I used.
+The station recorded a sharp increase in bicycle use after adding secure parking.
 
-中文：开始录回答后，我发现自己使用的语块数量增加了。
+中文：车站增加安全停车设施后，自行车使用量明显上升。
 
 ## 6. lack of
 
 **Meaning:** 缺乏
 
 **Pattern:** `lack of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +164,17 @@ A lack of practice is the main reason for slow progress.
 
 **Natural example**
 
-My problem is not a lack of interest; it is a lack of repeated output.
+The project failed because of a lack of clear ownership, not a lack of technical skill.
 
-中文：我的问题不是缺少兴趣，而是缺少反复输出。
+中文：项目失败是因为责任归属不清，而不是技术能力不足。
 
 ## 7. aware of
 
 **Meaning:** 意识到
 
 **Pattern:** `be aware of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -173,15 +191,17 @@ You should be aware of your common mistakes.
 
 **Natural example**
 
-Once I am aware of a repeated error, I can design a small drill for it.
+Before accepting the offer, make sure you are aware of the weekend work requirement.
 
-中文：一旦意识到反复错误，我就能为它设计一个小练习。
+中文：接受工作前，要确认自己清楚周末工作的要求。
 
 ## 8. capable of
 
 **Meaning:** 有能力
 
 **Pattern:** `be capable of doing sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +218,17 @@ You are capable of writing a clear paragraph.
 
 **Natural example**
 
-I am capable of using these chunks, but only if I practice them under pressure.
+The older machine is still capable of producing accurate parts when it is properly maintained.
 
-中文：我有能力使用这些语块，但前提是在压力下练习它们。
+中文：这台旧机器只要维护得当，仍能生产精确零件。
 
 ## 9. available to
 
 **Meaning:** 可供……使用
 
 **Pattern:** `be available to sb`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -223,15 +245,21 @@ The materials are available to all students.
 
 **Natural example**
 
-The practice files are available to me every day, but I still have to use them actively.
+Free legal advice is available to tenants whose landlords refuse essential repairs.
 
-中文：练习文件每天都能用，但我仍然必须主动使用。
+中文：房东拒绝必要维修时，租户可以获得免费的法律咨询。
+
+**Usage note**
+
+Names who can obtain or use something: `available to residents`.
 
 ## 10. dependent on
 
 **Meaning:** 依赖
 
 **Pattern:** `be dependent on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -248,15 +276,21 @@ Success is dependent on regular practice.
 
 **Natural example**
 
-My recall speed is heavily dependent on how often I use the phrase in real answers.
+The village is heavily dependent on one bridge for food, fuel, and emergency services.
 
-中文：我的回忆速度很大程度上取决于我在真实回答中使用短语的频率。
+中文：这个村庄的食品、燃料和应急服务高度依赖一座桥。
+
+**Usage note**
+
+Adjective phrase. Compare the verb phrase `depend on`; both take `on`.
 
 ## 11. belong to
 
 **Meaning:** 属于
 
 **Pattern:** `belong to sb/sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +307,17 @@ This file belongs to the review section.
 
 **Natural example**
 
-If a chunk belongs to spoken English, I should practice it in a spoken answer, not just in translation.
+These keys belong to the storage room and should stay at the front desk.
 
-中文：如果一个语块属于口语，我应该在口语回答里练，而不只是翻译。
+中文：这些钥匙是储藏室的，应该留在前台。
 
 ## 12. consist of
 
 **Meaning:** 由……组成
 
 **Pattern:** `consist of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -298,15 +334,17 @@ The course consists of ten new-content chapters.
 
 **Natural example**
 
-Each lesson consists of input, controlled output, recall, and review.
+The emergency kit consists of water, a flashlight, basic medicine, and a battery radio.
 
-中文：每课由输入、受控输出、回忆和复习组成。
+中文：应急包由水、手电筒、基础药品和电池收音机组成。
 
 ## 13. depend on
 
 **Meaning:** 取决于；依赖
 
 **Pattern:** `depend on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -323,15 +361,17 @@ Your result will depend on regular review.
 
 **Natural example**
 
-Whether I remember a chunk next week depends on how often I use it this week.
+Whether the outdoor concert goes ahead will depend on the wind, not just the rain.
 
-中文：我下周能否记住一个语块，取决于这周用它的频率。
+中文：户外音乐会能否举行取决于风力，而不只是降雨。
 
 ## 14. rely on
 
 **Meaning:** 依赖
 
 **Pattern:** `rely on sth/sb`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -348,15 +388,21 @@ Do not rely on translation alone.
 
 **Natural example**
 
-If I rely too much on the list order, I may think I know more than I do.
+The clinic cannot rely on volunteers to cover every evening shift.
 
-中文：如果我太依赖清单顺序，就可能高估自己会的程度。
+中文：诊所不能依靠志愿者承担每个晚班。
+
+**Usage note**
+
+Often implies trusting a person, tool, or source to provide needed support.
 
 ## 15. look for
 
 **Meaning:** 寻找
 
 **Pattern:** `look for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -373,15 +419,17 @@ I am looking for a better way to review.
 
 **Natural example**
 
-When I read an example, I should look for the pattern I can reuse.
+When comparing insurance policies, look for exclusions hidden in the small print.
 
-中文：读例句时，我应该寻找可以复用的结构。
+中文：比较保险条款时，要注意小字里隐藏的除外责任。
 
 ## 16. a number of
 
 **Meaning:** 若干；许多
 
 **Pattern:** `a number of + plural noun`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -398,15 +446,21 @@ A number of students improved after regular review.
 
 **Natural example**
 
-After a number of short recordings, I can hear which phrases come out naturally.
+A number of residents reported the same low humming sound after midnight.
 
-中文：做了若干次短录音后，我能听出哪些短语说得自然。
+中文：多位居民报告午夜后听到同一种低沉的嗡嗡声。
+
+**Usage note**
+
+Takes a plural noun and normally a plural verb: `A number of residents are...`.
 
 ## 17. a wide range of
 
 **Meaning:** 广泛的
 
 **Pattern:** `a wide range of + plural noun`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -423,15 +477,17 @@ The activity covers a wide range of useful expressions.
 
 **Natural example**
 
-I want to use these chunks across a wide range of topics, not only in one sample answer.
+The repair cafe accepts a wide range of items, from lamps to small kitchen appliances.
 
-中文：我想在广泛话题中使用这些语块，而不只是在一个样例回答里。
+中文：维修咖啡馆接收的物品范围很广，从台灯到小型厨房电器都有。
 
 ## 18. one of the most
 
 **Meaning:** 最……之一
 
 **Pattern:** `one of the most + adjective + plural noun`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -448,15 +504,17 @@ This is one of the most useful methods for beginners.
 
 **Natural example**
 
-Active recall is one of the most effective ways to test whether a phrase is usable.
+Reliable childcare is one of the most important services for parents working irregular hours.
 
-中文：主动回忆是测试短语是否可用的最有效方式之一。
+中文：可靠的托儿服务是轮班家长最重要的服务之一。
 
 ## 19. the way in which
 
 **Meaning:** ……的方式
 
 **Pattern:** `the way in which + clause`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -473,15 +531,17 @@ The way in which you review affects your memory.
 
 **Natural example**
 
-Changing the way in which I review can change what I remember a week later.
+The new layout changes the way in which customers move through the store.
 
-中文：改变复习方式会改变我一周后还记得什么。
+中文：新布局改变了顾客在商店里的行走方式。
 
 ## 20. the extent to which
 
 **Meaning:** ……的程度
 
 **Pattern:** `the extent to which + clause`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -498,6 +558,11 @@ We need to measure the extent to which practice improves fluency.
 
 **Natural example**
 
-I want to know the extent to which daily recall improves my speaking, not just whether it feels useful.
+The survey measures the extent to which rising rent has affected independent shops.
 
-中文：我想知道每日回忆在多大程度上提高口语，而不只是感觉有用。
+中文：这项调查衡量租金上涨在多大程度上影响了独立商店。
+
+## Contrast notes
+
+- Something `depends on` a condition, is `dependent on` it, or `relies on` a source of support.
+- Have `access to` a resource; the resource is `available to` a person or group.

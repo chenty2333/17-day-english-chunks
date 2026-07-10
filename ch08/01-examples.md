@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `attitude toward sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `attitude toward mistakes`
@@ -23,15 +25,17 @@ Your attitude toward mistakes affects your progress.
 
 **Natural example**
 
-If I change my attitude toward mistakes, they become data instead of proof that I am bad at English.
+Her attitude toward customer complaints changed after she spent a week answering support calls.
 
-中文：如果我改变对错误的态度，错误就会变成数据，而不是证明我英语差。
+中文：接了一周支持电话后，她对顾客投诉的态度变了。
 
 ## 2. awareness of
 
 **Meaning:** 对……的意识
 
 **Pattern:** `awareness of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,17 @@ Awareness of common errors can improve your writing.
 
 **Natural example**
 
-Recording myself raises my awareness of pauses and repeated wording.
+The near miss raised public awareness of the danger at the crossing.
 
-中文：录音能提高我对停顿和重复用词的意识。
+中文：这次险情提高了公众对该路口危险性的认识。
 
 ## 3. personal experience
 
 **Meaning:** 个人经历
 
 **Pattern:** `from personal experience`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,15 +79,17 @@ I know from personal experience that speaking practice is hard at first.
 
 **Natural example**
 
-From personal experience, I know that phrases become easier only after I use them several times.
+From personal experience, I know that a cheap suitcase can become expensive after one long trip.
 
-中文：根据个人经历，我知道短语只有用过几次后才会变容易。
+中文：根据亲身经历，我知道便宜行李箱经历一次长途旅行后可能反而很贵。
 
 ## 4. positive attitude
 
 **Meaning:** 积极态度
 
 **Pattern:** `a positive attitude toward sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -98,15 +106,17 @@ A positive attitude can help you keep practicing.
 
 **Natural example**
 
-A positive attitude does not mean ignoring mistakes; it means using them to guide practice.
+A positive attitude helped the team stay calm, but it did not replace a realistic recovery plan.
 
-中文：积极态度不是忽略错误，而是用错误指导练习。
+中文：积极态度帮助团队保持冷静，但不能替代现实的恢复计划。
 
 ## 5. certain about
 
 **Meaning:** 对……确定
 
 **Pattern:** `be certain about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +133,21 @@ I am not certain about the answer.
 
 **Natural example**
 
-If I am not certain about a pattern, I should check it before using it in formal writing.
+I am certain about the total price, but I still need to confirm the delivery date.
 
-中文：如果我不确定某个结构，就应该在正式写作前查清楚。
+中文：总价我已经确定了，但仍需确认交付日期。
+
+**Usage note**
+
+Use for confidence about a fact or choice. Before an infinitive, use `certain to`, which has a different meaning.
 
 ## 6. concerned about
 
 **Meaning:** 担心
 
 **Pattern:** `be concerned about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,9 +164,9 @@ Teachers are concerned about students' reading habits.
 
 **Natural example**
 
-I am concerned about my recall speed, so I need more timed practice.
+Local shop owners are concerned about losing deliveries during the road closure.
 
-中文：我担心自己的回忆速度，所以需要更多限时练习。
+中文：当地店主担心封路期间无法收货。
 
 ## 7. familiar with
 
@@ -158,12 +174,14 @@ I am concerned about my recall speed, so I need more timed practice.
 
 **Pattern:** `be familiar with sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `be familiar with sth`
 - `become familiar with sth`
-- `feel familiar with sth`
-- `familiar with the pattern`
+- `grow familiar with sth`
+- `be thoroughly familiar with sth`
 
 **Core example**
 
@@ -173,15 +191,17 @@ I am familiar with the basic grammar rules.
 
 **Natural example**
 
-Being familiar with a phrase is not the same as being able to use it in conversation.
+Ask someone familiar with the building to check the evacuation map.
 
-中文：熟悉一个短语不等于能在对话中使用它。
+中文：请熟悉这栋楼的人检查疏散图。
 
 ## 8. famous for
 
 **Meaning:** 因……出名
 
 **Pattern:** `be famous for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +218,17 @@ This university is famous for engineering.
 
 **Natural example**
 
-A method should not be chosen only because it is famous for quick results.
+The town is famous for its winter market, but the quieter summer trails are just as enjoyable.
 
-中文：不能只因为一个方法以见效快出名就选择它。
+中文：这座小镇以冬季市集闻名，不过安静的夏季步道也同样值得体验。
 
 ## 9. care about
 
 **Meaning:** 关心
 
 **Pattern:** `care about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -223,15 +245,17 @@ Good teachers care about student progress.
 
 **Natural example**
 
-If I care about real progress, I have to test what I can do without hints.
+People care about delivery speed, but they also care about knowing where their package is.
 
-中文：如果我关心真实进步，就必须测试没有提示时自己能做什么。
+中文：人们关心配送速度，也关心能否知道包裹在哪里。
 
 ## 10. complain about
 
 **Meaning:** 抱怨
 
 **Pattern:** `complain about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -248,15 +272,17 @@ It is easy to complain about homework.
 
 **Natural example**
 
-I can complain about the workload, or I can reduce it and keep the useful parts.
+Several guests complained about the noise, but none had been told about the renovation.
 
-中文：我可以抱怨任务量，也可以缩减任务并保留有用部分。
+中文：几位客人抱怨噪声，但之前没人告知他们酒店正在装修。
 
 ## 11. believe in
 
 **Meaning:** 相信
 
 **Pattern:** `believe in sth/sb`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +299,17 @@ I believe in the value of daily practice.
 
 **Natural example**
 
-I believe in small routines because they are easier to repeat than big plans.
+I believe in giving people a second chance, but trust still has to be rebuilt.
 
-中文：我相信小流程，因为它们比大计划更容易重复。
+中文：我相信应该给人第二次机会，但信任仍需要重建。
 
 ## 12. related to
 
 **Meaning:** 与……相关
 
 **Pattern:** `be related to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -298,15 +326,17 @@ This problem is related to time management.
 
 **Natural example**
 
-My speaking problem is closely related to recall speed, not just pronunciation.
+The second outage was related to the same cooling fault as the first one.
 
-中文：我的口语问题和回忆速度密切相关，不只是发音问题。
+中文：第二次停机与第一次是同一个冷却故障造成的。
 
 ## 13. at least
 
 **Meaning:** 至少
 
 **Pattern:** `at least + number/clause`
+
+**Register:** Neutral; common in both speech and writing.
 
 **Useful collocations**
 
@@ -323,15 +353,17 @@ You should review the phrase at least once tomorrow.
 
 **Natural example**
 
-At least for now, I should focus on accuracy before trying to speak faster.
+The repair will take at least two days because the part has to come from another city.
 
-中文：至少现在，我应该先关注准确性，再追求更快。
+中文：由于零件要从另一个城市运来，维修至少需要两天。
 
 ## 14. to be fair
 
 **Meaning:** 公平地说
 
 **Pattern:** `to be fair, + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -348,9 +380,9 @@ To be fair, the task is difficult but useful.
 
 **Natural example**
 
-To be fair, memorizing lists can help at first, but it is not enough for output.
+To be fair, the waiter apologized immediately and removed the charge from the bill.
 
-中文：公平地说，背清单一开始有帮助，但对输出来说还不够。
+中文：公平地说，服务员立刻道了歉，并从账单中取消了那项费用。
 
 ## 15. as far as I know
 
@@ -358,10 +390,12 @@ To be fair, memorizing lists can help at first, but it is not enough for output.
 
 **Pattern:** `as far as I know, + clause`
 
+**Register:** Spoken; usually informal or conversational.
+
 **Useful collocations**
 
 - `as far as I know, ...`
-- `as far as I know about sth`
+- `as far as I know, no ...`
 - `as far as I know, this is true`
 - `as far as I know, there is no ...`
 
@@ -373,15 +407,21 @@ As far as I know, this is a common expression.
 
 **Natural example**
 
-As far as I know, the phrase is common, but it sounds formal in casual speech.
+As far as I know, the road is open, but buses are still using a temporary stop.
 
-中文：据我所知，这个短语很常见，但在随意口语里偏正式。
+中文：据我所知，道路已经开放，但公交仍在使用临时站点。
+
+**Usage note**
+
+Limits a claim to your knowledge; it does not mean the claim has been verified.
 
 ## 16. as far as I can tell
 
 **Meaning:** 据我判断
 
 **Pattern:** `as far as I can tell, + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -398,15 +438,21 @@ As far as I can tell, your answer is natural.
 
 **Natural example**
 
-As far as I can tell from the recording, my pauses are shorter than last week.
+As far as I can tell from the photos, the damage is limited to the outer panel.
 
-中文：从录音判断，我的停顿比上周短。
+中文：从照片判断，损坏似乎仅限于外板。
+
+**Usage note**
+
+Signals a judgment based on the information currently visible.
 
 ## 17. if I remember correctly
 
 **Meaning:** 如果我没记错
 
 **Pattern:** `if I remember correctly, + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -423,15 +469,17 @@ If I remember correctly, we learned this phrase yesterday.
 
 **Natural example**
 
-If I remember correctly, this phrase is usually followed by a noun phrase.
+If I remember correctly, the warranty ends in September, not at the end of the year.
 
-中文：如果我没记错，这个短语后面通常接名词短语。
+中文：如果我没记错，保修九月到期，不是年底。
 
 ## 18. it depends
 
 **Meaning:** 看情况
 
 **Pattern:** `it depends on sth`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -448,15 +496,17 @@ It depends on how much time you have.
 
 **Natural example**
 
-It depends on the task: for recall, short and frequent practice works better for me.
+It depends on the weather; the lower path floods after heavy rain.
 
-中文：这取决于任务：对回忆来说，短而频繁的练习更适合我。
+中文：这要看天气；大雨后下面那条路会被淹。
 
 ## 19. you could say that
 
 **Meaning:** 可以说
 
 **Pattern:** `you could say that + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -473,15 +523,17 @@ You could say that review is the real test.
 
 **Natural example**
 
-You could say that a phrase is not learned until I can use it without seeing it.
+You could say that the cafe became an unofficial office for half the neighborhood.
 
-中文：可以说，只有在看不见时能用出短语，才算真正学会。
+中文：可以说，这家咖啡馆成了半个社区的非正式办公室。
 
 ## 20. let me think
 
 **Meaning:** 让我想想
 
 **Pattern:** `let me think`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -498,6 +550,11 @@ Let me think; I need a better example.
 
 **Natural example**
 
-Let me think for a second; I want to answer without translating from Chinese.
+Let me think. The last time the alarm failed was just after the battery was replaced.
 
-中文：让我想一下，我想不靠中文翻译来回答。
+中文：让我想想。警报器上次失灵，正好是在换过电池之后。
+
+## Contrast notes
+
+- `As far as I know` limits knowledge; `as far as I can tell` reports a current judgment from evidence.
+- Uncertainty markers should make a claim accurate, not merely make confident claims sound polite.

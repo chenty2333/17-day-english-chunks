@@ -1,35 +1,33 @@
 # ch08 Speaking and Writing Output - 态度、观点与不确定表达
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about your attitude toward mistakes.
-Situation: You are giving an honest reflection on your attitude toward mistakes and uncertainty in speaking.
+Topic: a cautious spoken recommendation.
+Situation: A friend asks whether a popular restaurant is worth a long trip. Give a balanced, uncertain answer.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `personal experience`
-- `attitude toward`
+- `let me think`
 - `to be fair`
-- `positive attitude`
-- `it depends`
+- `if I remember correctly`
+- `as far as I know`
 
 ## Writing
-Write 80-120 words about your attitude toward mistakes.
-Situation: Write a reflective paragraph about one weakness in your English and how you will respond to it with a positive attitude.
+Situation: Write an 80-120 word cautious recommendation about whether a company should keep a hybrid-work policy.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `personal experience`
-- `attitude toward`
-- `to be fair`
-- `positive attitude`
+- `as far as I can tell`
 - `it depends`
+- `at least`
+- `you could say that`

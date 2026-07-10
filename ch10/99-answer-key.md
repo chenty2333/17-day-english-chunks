@@ -2,52 +2,78 @@
 
 ## 02-guided-cn-en
 
-1. I still pause a lot, you know, but at least I can keep speaking.
-2. Recording myself feels kind of awkward, but it helps me notice problems.
-3. When I get stuck, I can take a short break and then try the recall task again.
-4. Using chunks in real answers may lead to faster recall in conversation.
-5. If I forget many chunks after two days, this raises the question of whether the review interval is too long.
-6. My hesitation is mainly due to slow recall, not a lack of ideas.
-7. I pretty much understand the structure, but I still need practice using it.
-8. Forgetting the phrase the next day highlights the importance of timely review.
-9. A useful expression should work across a wide range of topics.
-10. My first answer was more or less correct, but it did not sound natural.
-11. The point is not to finish the file quickly, but to make the chunks usable.
-12. I sort of understand this expression, but I cannot use it quickly yet.
-13. Further research is needed to test whether this schedule works for advanced learners.
-14. I was wondering if you could point out which expressions sound unnatural.
-15. That makes sense: if I never use the phrase, it will not appear in my speaking.
-16. What I'm trying to say is that the system must force me to use the phrases.
-17. I want these expressions to feel available, not just familiar, if that makes sense.
-18. Do you happen to know whether this expression sounds too formal in casual conversation?
-19. A short daily recording is likely to improve my speaking confidence over time.
-20. The thing is, I do not need harder material; I need more realistic retrieval practice.
+These are model answers, not the only possible translations.
+
+1. I still want to repair the old camera, **you know**; it belonged to my father.
+2. This email sounds **kind of** harsh, so let us soften it before sending it.
+3. You have stared at the error for too long; **take a five-minute break**.
+4. If the team does not record decisions, this **may lead to** the same arguments later.
+5. The opposite results from the two stores **raise the question of** whether the test conditions were comparable.
+6. The damage to the south wall **is due to** poor drainage.
+7. The meeting **pretty much** used up the budget, so we cannot add another feature.
+8. The accidental release **highlights the importance of** checking data again before publication.
+9. The service must meet the needs of a **wide range** of users, from students to retirees.
+10. The room is **more or less** back to normal, apart from the slightly different wall color.
+11. **The point is** that we need to restore the service first and investigate responsibility afterward.
+12. I **sort of** remember the entrance being on the left, but we should check the map.
+13. **Further research is needed to** establish whether the material is equally durable in humid climates.
+14. **I was wondering if** I could move the appointment to Thursday afternoon.
+15. **That makes sense**; moving the entrance north explains why the queue has shifted.
+16. **What I'm trying to say is** that I am not refusing; the schedule is simply not workable.
+17. I want the menu to feel easier to navigate, not simply shorter, **if that makes sense**.
+18. **Do you happen to know** if there is a pharmacy nearby that opens on Sundays?
+19. Adding a night service **is likely to** make commuting easier for hospital staff.
+20. **The thing is**, we do not need a final answer today; we only need to decide the next step.
 
 ## 03-guided-qa
 
 ### Task 1
-No single fixed answer. Check:
-- The answer directly responds to: Clarify the difference between finishing files and making phrases usable.
-- It uses all required chunks: the point is, that makes sense, what I'm trying to say is
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+**The point is** that the deadline cannot move. **What I'm trying to say is** that we should deliver the essential part now and the rest later, **if that makes sense**.
+
+**Check**
+
+- Directly answers: A colleague thinks you want to cancel a project, but you only want to reduce its scope. Clarify your position.
+- Uses all required chunks: the point is, if that makes sense, what I'm trying to say is.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 2
-No single fixed answer. Check:
-- The answer directly responds to: You are explaining your final strategy but need time to think. Keep speaking naturally.
-- It uses all required chunks: the thing is, you know, let me think
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+**The thing is**, we are repeating the same two points, **you know**. Let us **take a break** for ten minutes and return with one concrete option each.
+
+**Check**
+
+- Directly answers: You are stuck in an unproductive meeting. Suggest a pause in a natural spoken style.
+- Uses all required chunks: the thing is, you know, take a break.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 3
-No single fixed answer. Check:
-- The answer directly responds to: Ask politely whether an expression sounds too formal in conversation.
-- It uses all required chunks: I was wondering if, sort of, do you happen to know
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+**I was wondering if** the riverside path is open today. **Do you happen to know** whether it gets **sort of** muddy after heavy rain?
+
+**Check**
+
+- Directly answers: Politely ask a local resident whether a walking route is somewhat difficult after rain.
+- Uses all required chunks: I was wondering if, sort of, do you happen to know.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 4
-No single fixed answer. Check:
-- The answer directly responds to: Summarize why spaced review matters in a semi-academic tone.
-- It uses all required chunks: this highlights the importance of, further research is needed to, this may lead to
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+The difference **may be due to** customer age, and this **is likely to** affect how the new display is used. It also **raises the question of** whether the two stores provide comparable test conditions.
+
+**Check**
+
+- Directly answers: A trial produced different results in two stores. State three cautious academic interpretations.
+- Uses all required chunks: this raises the question of, this is likely to, this is due to.
+- Connects the ideas instead of giving three separate definitions.
 
 ## 04-end-of-day-recall
 
@@ -76,31 +102,44 @@ No single fixed answer. Check:
 
 ### Part B
 
-1. I was wondering if you could give me feedback.
-2. This is likely to improve your confidence.
-3. I try to learn phrases in groups, if that makes sense.
-4. That makes sense because review strengthens memory.
-5. The point is that you need active recall.
-6. Further research is needed to test this method.
-7. Speaking practice is hard at first, you know.
-8. The course covers a wide range of topics.
-9. This raises the question of how often students should review.
-10. The answer is sort of correct, but it sounds unnatural.
+1. **I was wondering if** you could give me feedback.
+2. The missing guardrail needs replacement; this **is likely to** delay the reopening.
+3. I try to learn phrases in groups, **if that makes sense**.
+4. **That makes sense** because review strengthens memory.
+5. **The point is** that you need active recall.
+6. **Further research is needed to** understand how microplastics affect soil health.
+7. Speaking practice is hard at first, **you know**.
+8. The course covers a **wide range** of topics.
+9. Night buses are consistently full; this **raises the question of** whether service ends too early.
+10. The answer is **sort of** correct, but it sounds unnatural.
 
 ### Part C
 
-1. My hesitation is mainly due to slow recall, not a lack of ideas.
-2. When I get stuck, I can take a short break and then try the recall task again.
-3. A useful expression should work across a wide range of topics.
-4. What I'm trying to say is that the system must force me to use the phrases.
-5. My first answer was more or less correct, but it did not sound natural.
-6. If I forget many chunks after two days, this raises the question of whether the review interval is too long.
-7. The thing is, I do not need harder material; I need more realistic retrieval practice.
-8. The point is not to finish the file quickly, but to make the chunks usable.
+1. My hesitation **is mainly due to** slow recall, not a lack of ideas.
+2. When I get stuck, I can **take a short break** and then try the recall task again.
+3. The shop carries a **wide range** of sizes, but the waterproof model comes in only two colors.
+4. **What I'm trying to say is** that the system must force me to use the phrases.
+5. The two budgets are **more or less** the same in total, but they spend the money differently.
+6. If I forget many chunks after two days, this **raises the question of** whether the review interval is too long.
+7. **The thing is**, I do not need harder material; I need more realistic retrieval practice.
+8. **The point is** not which route is shortest but which one is safer at night.
 
 ## 05-speaking-writing-output
 
-No single fixed answer. Check: clear meaning, required chunks used naturally, no Chinese word order.
+### Speaking model
+
+The kitchen is **pretty much** finished, and the bathroom is **more or less** usable. The bedroom is **kind of** a mess because the new floor arrived late. You think we can move in but should expect another week of work? **That makes sense**. We just need the water and electricity checked first.
+
+### Writing model
+
+The pilot attracted a **wide range** of passengers and reduced average waiting time, but usage varied substantially by neighborhood. This **highlights the importance of** examining local service patterns rather than relying only on a citywide average. More frequent buses **may lead to** higher ridership where existing waits are longest. **Further research is needed to** determine whether the increase continues after the introductory fare ends. A follow-up should compare regular fares, seasonal demand, and service reliability in each neighborhood before expansion.
+
+### Self-check
+
+- The answer fits the stated audience, purpose, and register.
+- Every required chunk is grammatical and contributes real meaning.
+- The speaking second take improves one problem without becoming a memorized script.
+- The writing revision improves clarity rather than merely adding another chunk.
 
 ## 06-review
 
@@ -129,31 +168,37 @@ No single fixed answer. Check: clear meaning, required chunks used naturally, no
 
 ### D1 ch09 Part B
 
-1. There is no doubt that output feels awkward at first, but it is part of the process.
-2. My experience with flashcards shows that recognition is much easier than active use.
-3. The exercises should be challenging, but at the same time short enough to do every day.
-4. The main reason I forget chunks is that I do not recall them often enough.
-5. My speaking suffers from slow recall, even when I have ideas.
-6. I should judge the task in relation to my goal, not by how advanced it looks.
+1. **There is no doubt that** output is uncomfortable at first, but that is part of the process.
+2. My **experience with** flashcards shows that recognition is much easier than production.
+3. The exercises should be challenging, but **at the same time** they must be short enough to repeat.
+4. The **main reason** I forget phrases is that I do not retrieve them often enough.
+5. My speaking **suffers from** slow recall, even when I understand the topic.
+6. I should judge the task **in relation to** my goal, not in relation to how impressive it looks.
 
 ### D3 ch07 Part A
 
-1. Each daily lesson consists of input, output, recall, and review.
-2. Once I am aware of a repeated mistake, I can practice it directly.
-3. When I take notes, I should write down usable patterns, not just isolated words.
-4. The materials are available to me, but the key is whether I actually use them.
-5. I want to use these chunks across a wide range of topics.
-6. I should stop looking for new materials and take advantage of the resources I already have.
-7. I want to measure the extent to which daily recall improves my speaking.
-8. I am capable of using these chunks, but I need to practice them under pressure.
-9. The benefit of recall practice is that it shows what I can use without hints.
-10. The way in which I review affects what I remember a week later.
+1. The standard inspection **consists of** a visual check, a pressure test, and a written report.
+2. Visitors must be **aware of** the risk of falling objects before entering the construction area.
+3. During the negotiation, she **took notes** on both the figures and who proposed each condition.
+4. The grant is **available only to** businesses with no more than fifty employees.
+5. The helpline deals with **a wide range of** practical issues, from housing to family care.
+6. Ticket holders can **take advantage of** free luggage storage before the event.
+7. The report examines **the extent to which** automation reduces repetitive work rather than simply counting job losses.
+8. After the repair, the old pumping station is still **capable of** processing millions of liters of water each day.
+9. The **benefit of** a single service desk is that customers do not have to visit three departments.
+10. The app has changed **the way in which** restaurants receive and assign delivery orders.
 
 ### D3 ch07 Part B
-No single fixed answer. Check:
-- The answer directly responds to: You already have enough materials. Explain how you will use available resources instead of looking for more.
-- It uses all required chunks: available to, take advantage of, access to.
-- It is 2-4 connected sentences, not three separate definitions.
+
+**Model answer**
+
+The clinic should list its **available resources**, including phones, printed forms, and the nearby pharmacy. It should not **rely on** one connection, and it can **take advantage of** offline features already included in its software.
+
+**Check**
+
+- Directly answers: A rural clinic loses internet access regularly. Explain how it should prepare without buying an entirely new system.
+- Uses all required chunks: available resources, take advantage of, rely on.
+- Forms one short argument rather than three definitions.
 
 ### D7 ch03 Part A
 
@@ -168,9 +213,16 @@ No single fixed answer. Check:
 9. based on
 10. valuable information
 
-### D7 ch03 Parts B-C
-No single fixed answer. Check:
-- Writing responds to: Write a short evidence-based summary of your practice results. Use your recordings, wrong-list, or recall scores as evidence.
-- Speaking responds to: Report a small self-study result in 60 seconds. State the evidence first, then give a cautious conclusion.
-- Writing uses at least 6 suggested chunks naturally.
-- Speaking uses at least 4 suggested chunks without reading a full script.
+### D7 ch03 Part B - Writing model
+
+Before expanding the pilot, the shop should **look at** queue time, error rates, assistance requests, and customer age across several locations. The current recommendation is **based on** one busy branch. Shorter queues are **strong evidence** of faster checkout there, and this **is supported by** transaction timestamps. However, **there is little evidence that** the system works equally well for large baskets or customers who need assistance. Management should not **draw a conclusion** about a national rollout until those groups and quieter branches have been tested. Staff workload and equipment failures should also be compared with the existing checkout process in the same stores.
+
+### D7 ch03 Part C - Speaking model
+
+**The results show that** most customers completed the new return form without calling support. Comments provide **valuable information** about the remaining problem: people cannot find the order number. One response is a clear **example of** this confusion because the customer entered a product name instead. **The findings suggest that** the form itself works, but the instructions before it need one simple example.
+
+**Check**
+
+- Both answers fit their different situations and registers.
+- Every required chunk contributes to a connected answer.
+- The spoken answer is delivered from keywords rather than read from the model.

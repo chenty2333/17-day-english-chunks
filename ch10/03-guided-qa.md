@@ -3,29 +3,29 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: Clarify the difference between finishing files and making phrases usable.
+Question: A colleague thinks you want to cancel a project, but you only want to reduce its scope. Clarify your position.
 
 Required chunks:
 - `the point is`
-- `that makes sense`
+- `if that makes sense`
 - `what I'm trying to say is`
 
 Your answer:
 
 
 ## Task 2
-Question: You are explaining your final strategy but need time to think. Keep speaking naturally.
+Question: You are stuck in an unproductive meeting. Suggest a pause in a natural spoken style.
 
 Required chunks:
 - `the thing is`
 - `you know`
-- `let me think`
+- `take a break`
 
 Your answer:
 
 
 ## Task 3
-Question: Ask politely whether an expression sounds too formal in conversation.
+Question: Politely ask a local resident whether a walking route is somewhat difficult after rain.
 
 Required chunks:
 - `I was wondering if`
@@ -36,11 +36,11 @@ Your answer:
 
 
 ## Task 4
-Question: Summarize why spaced review matters in a semi-academic tone.
+Question: A trial produced different results in two stores. State three cautious academic interpretations.
 
 Required chunks:
-- `this highlights the importance of`
-- `further research is needed to`
-- `this may lead to`
+- `this raises the question of`
+- `this is likely to`
+- `this is due to`
 
 Your answer:

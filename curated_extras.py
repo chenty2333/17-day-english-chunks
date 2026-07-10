@@ -586,7 +586,7 @@ CURATED_EXTRAS = {
         "Before I give a presentation, I need to practice the opening so I do not freeze.",
     ),
     "common practice": e(
-        ["a common practice in sth", "standard common practice", "be common practice", "a common practice among sb"],
+        ["a common practice in sth", "standard practice", "be common practice", "a common practice among sb"],
         "Peer review is a common practice in writing classes.",
         "同伴互评是写作课中的常见做法。",
         "It is common practice to check sources before using an academic phrase.",
@@ -1159,7 +1159,7 @@ CURATED_EXTRAS = {
         "I am concerned about my recall speed, so I need timed practice.",
     ),
     "familiar with": e(
-        ["be familiar with sth", "become familiar with sth", "feel familiar with sth", "familiar with the pattern"],
+        ["be familiar with sth", "become familiar with sth", "grow familiar with sth", "be thoroughly familiar with sth"],
         "I am familiar with the basic grammar rules.",
         "我熟悉基本语法规则。",
         "Being familiar with a phrase is not the same as being able to use it in conversation.",
@@ -1231,7 +1231,7 @@ CURATED_EXTRAS = {
         "To be fair, memorizing lists is not useless, but it is far from enough.",
     ),
     "as far as I know": e(
-        ["as far as I know, ...", "as far as I know about sth", "as far as I know, this is true", "as far as I know, there is no ..."],
+        ["as far as I know, ...", "as far as I know, no ...", "as far as I know, this is true", "as far as I know, there is no ..."],
         "As far as I know, this is a common expression.",
         "据我所知，这是一个常见表达。",
         "As far as I know, the phrase is common, but it sounds formal in casual speech.",
@@ -1517,8 +1517,8 @@ CURATED_EXTRAS = {
         ["pretty much understand", "pretty much the same", "pretty much finished", "pretty much every day"],
         "I pretty much understand the idea now.",
         "我现在基本上理解这个想法了。",
-        "The structure is pretty much clear, but I still need practice using it.",
-        "结构基本清楚了，但我还需要练习使用它。",
+        "I pretty much understand the structure, but I still need practice using it.",
+        "这个结构我基本理解了，但还需要练习使用。",
         "结构我基本懂了，问题是还不够熟。",
         "I pretty much understand the structure, but I still need practice using it.",
     ),

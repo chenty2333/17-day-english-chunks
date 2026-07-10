@@ -3,81 +3,81 @@
 Translate the meaning, not the Chinese wording. You are told which chunk to use, so the goal is accurate, natural English.
 
 1. Use `key factor`.
-   - 中文: 真正关键的不是看了多少，而是有没有反复回忆。
-   - English: 
+   - 中文: 选择供应商时，交付稳定性比最低报价更关键。
+   - English:
 
 2. Use `play a role`.
-   - 中文: 看例句有用，但真正让表达自动化的是反复输出。
-   - English: 
+   - 中文: 除了饮食，睡眠也会影响运动后的恢复。
+   - English:
 
 3. Use `make a difference`.
-   - 中文: 每次回答只多用一个新表达，看起来小，但真的有用。
-   - English: 
+   - 中文: 每天提前十分钟开门，就能让早班乘客少排很久的队。
+   - English:
 
 4. Use `impact on`.
-   - 中文: 晚复习也有用，但没有按时复习效果好。
-   - English: 
+   - 中文: 新停车规定对周边居民会有什么影响？
+   - English:
 
 5. Use `the impact of`.
-   - 中文: 不记录几天后还记得多少，我就看不出复习的作用。
-   - English: 
+   - 中文: 评估政策时，不能忽略它对小企业的影响。
+   - English:
 
 6. Use `this indicates that`.
-   - 中文: 录音里我停顿少了，说明这些短语更容易想起来了。
-   - English: 
+   - 中文: 北门排队时间明显更长，说明人员配置不均。
+   - English:
 
 7. Use `the importance of`.
-   - 中文: 第二天就忘，说明间隔复习真的重要。
-   - English: 
+   - 中文: 这次险情说明定期消防演练有多重要。
+   - English:
 
 8. Use `important role`.
-   - 中文: 例句很重要，但不能替代我自己说和写。
-   - English: 
+   - 中文: 项目延期时，及时沟通对维持客户信任很重要。
+   - English:
 
 9. Use `have an impact`.
-   - 中文: 复习方式会直接影响我之后能不能说出这些短语。
-   - English: 
+   - 中文: 新的轮班制度会不会影响员工照顾孩子，需要提前评估。
+   - English:
 
 10. Use `influence on`.
-   - 中文: 我练的题型会影响我最终能说出什么。
-   - English: 
+   - 中文: 包装颜色会不会影响顾客对味道的判断？
+   - English:
 
 11. Use `long-term effect`.
-   - 中文: 这个练习长期看应该会让我更快说出常用表达。
-   - English: 
+   - 中文: 我们还不知道长期夜班会怎样影响员工健康。
+   - English:
 
 12. Use `the role of`.
-   - 中文: 例句不是让我照抄，而是让我看懂可复用结构。
-   - English: 
+   - 中文: 这份报告要说明管理层在处理投诉中承担了什么角色。
+   - English:
 
 13. Use `this implies that`.
-   - 中文: 我能翻译但说不出来，说明不能只练翻译。
-   - English: 
+   - 中文: 三个部门都报同一种错误，这意味着问题可能出在共享系统。
+   - English:
 
 14. Use `effect on`.
-   - 中文: 要看方法有没有影响，我得比较几周的录音。
-   - English: 
+   - 中文: 我们需要观察涨价对续订率有什么影响。
+   - English:
 
 15. Use `result of`.
-   - 中文: 我说得更顺不是碰巧，而是每天小复习积累出来的。
-   - English: 
+   - 中文: 这次误报是两个传感器同时故障造成的。
+   - English:
 
 16. Use `this demonstrates that`.
-   - 中文: 最后的录音能证明，反复回忆确实让口语更顺。
-   - English: 
+   - 中文: 小范围试点让等待时间减半，说明这个调整确实有效。
+   - English:
 
 17. Use `this suggests that`.
-   - 中文: 我说过的表达更容易记住，这说明输出有助于记忆。
-   - English: 
+   - 中文: 大多数退货都提到尺寸不合，这说明尺码说明不够清楚。
+   - English:
 
 18. Use `this has implications for`.
-   - 中文: 如果输出真的帮助记忆，那我以后复习单词也该多做输出。
-   - English: 
+   - 中文: 如果夏季高温会降低产量，工厂排班方式就需要调整。
+   - English:
 
 19. Use `negative impact`.
-   - 中文: 练习太长会让我逃避，反而影响坚持。
-   - English: 
+   - 中文: 突然取消班车，可能会影响没有汽车的员工。
+   - English:
 
 20. Use `significant impact`.
-   - 中文: 练习乱序后，我没法靠顺序猜答案，效果明显更好。
+   - 中文: 远程问诊对偏远地区居民就医产生了明显影响。
    - English:

@@ -1,35 +1,33 @@
 # ch02 Speaking and Writing Output - 问题、挑战与解决
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about a challenge you solved.
-Situation: You are explaining to a classmate why repeating the same mistake is useful data, not just failure. Give a practical next step.
+Topic: a repeated operational problem.
+Situation: Tell a manager about a recurring delivery failure. Separate the symptom from the underlying issue and recommend what to investigate.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `take action`
-- `face a challenge`
+- `real problem`
 - `solve a problem`
-- `practical solution`
+- `reason for`
 - `common mistake`
 
 ## Writing
-Write 80-120 words about a challenge you solved.
-Situation: Write a short problem-solution note about one repeated English mistake and how you will deal with it this week.
+Situation: Write an 80-120 word incident note about a temporary fix that could create another problem. Recommend a lasting response.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `take action`
-- `face a challenge`
-- `solve a problem`
-- `practical solution`
-- `common mistake`
+- `short-term solution`
+- `this can be explained by`
+- `result in`
+- `solution to`

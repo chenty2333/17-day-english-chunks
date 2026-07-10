@@ -2,52 +2,78 @@
 
 ## 02-guided-cn-en
 
-1. Memorizing a few sentences before a test is only a short-term solution.
-2. My real challenge is not understanding examples, but using them when I speak.
-3. When the same error keeps appearing, I need to look into the pattern behind it.
-4. I cannot avoid speaking just because I am afraid of making mistakes.
-5. I am not fully ready, but I can start practicing without hints.
-6. Collecting more material without output has become a serious issue.
-7. My major problem is not understanding; it is recalling the phrase without hints.
-8. If I do not understand the reason for the mistake, I will probably repeat it.
-9. A common mistake I made was understanding a phrase but never using it in my own sentence.
-10. Before changing my plan, I need to identify the cause of my forgetting.
-11. I should not just move forward; I need to solve the problem that keeps slowing me down.
-12. I made the same mistake again, so I need to add it to my wrong-list.
-13. I already know what the problem is, so I need to take action now.
-14. My slow progress can be explained by the fact that I rarely use these expressions.
-15. When I meet a difficult phrase, I should not skip it; I should deal with it right away.
-16. Skipping review may save time today, but it can result in forgetting tomorrow.
-17. The real problem is not a lack of material, but a lack of active recall.
-18. I do not need a complex plan; I need a practical solution that I can follow every day.
-19. There is a problem with this plan: it does not make me recall the chunks.
-20. The solution to this problem is not rereading, but recalling without hints.
+These are model answers, not the only possible translations.
+
+1. Borrowing a colleague's computer is a **short-term solution**, not a replacement for repairing mine.
+2. She will **face the challenge** of leading a team with little experience and limited time.
+3. We should **look into** why the electricity bill doubled this month.
+4. Do not stay silent just because you are **afraid of** asking a simple question.
+5. The proposal is not perfect, but it is **ready to** be discussed with the client.
+6. It is a **serious issue** if employees do not feel safe reporting accidents.
+7. The distance from the subway is a **major problem** for people attending the event.
+8. Please explain the **reason for** requesting a change of work location on the form.
+9. A **common mistake** for first-time budgeters is to forget about annual expenses.
+10. The doctor is still trying to identify the **cause of** the repeated headaches.
+11. We need to **solve the scheduling problem** before the Saturday morning shift.
+12. If you **make a mistake** in the address, the package may go to another building.
+13. You should **take immediate action** and contact the bank when you see an unfamiliar charge.
+14. The colder temperature in the north room **can be explained by** the poorly sealed windows.
+15. The property manager needs to **deal with** the noise complaint, not just forward it.
+16. A lack of regular maintenance can **result in** much more expensive repairs.
+17. The **real problem** is not the size of the menu but the long wait for every dish.
+18. Setting quiet hours is a **practical solution** to the noise problem before a full renovation.
+19. The **problem with** this plan is its high long-term maintenance cost.
+20. We need a **solution to** the uneven workload rather than relying on overtime.
 
 ## 03-guided-qa
 
 ### Task 1
-No single fixed answer. Check:
-- The answer directly responds to: A friend is afraid to speak because of mistakes. Give a realistic response.
-- It uses all required chunks: common mistake, afraid of, deal with
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+Food waste is a **major problem** because the restaurant prepares the same amount every day. The likely **cause of** the waste is weak demand forecasting, and a **practical solution** is to prepare smaller batches later in the evening.
+
+**Check**
+
+- Directly answers: A small restaurant loses money on food that is thrown away. Diagnose the situation and propose a realistic fix.
+- Uses all required chunks: cause of, major problem, practical solution.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 2
-No single fixed answer. Check:
-- The answer directly responds to: Your study plan looks organized but does not help you remember phrases. Diagnose the issue and propose a fix.
-- It uses all required chunks: major problem, cause of, practical solution
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+A blocked emergency exit is a **serious issue**, not a minor inconvenience. Management must **take action** immediately and **deal with** the storage practice that keeps blocking the door.
+
+**Check**
+
+- Directly answers: Workers report that an emergency exit is repeatedly blocked. Explain an appropriate response.
+- Uses all required chunks: serious issue, take action, deal with.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 3
-No single fixed answer. Check:
-- The answer directly responds to: You keep making the same error in writing. Explain what the problem is and what you will do next.
-- It uses all required chunks: make a mistake, take action, real problem
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+The receptionist **made a mistake** when entering the room type. There is also a **problem with** the confirmation system, so the hotel should **look into** why the mismatch was not detected.
+
+**Check**
+
+- Directly answers: A hotel booked you into the wrong room. Explain what happened and what the staff should investigate.
+- Uses all required chunks: make a mistake, look into, problem with.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 4
-No single fixed answer. Check:
-- The answer directly responds to: Explain why passive review failed and what kind of solution would work better.
-- It uses all required chunks: solution to, this can be explained by, short-term solution
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+I will **face the challenge** of giving clear direction to more experienced colleagues. I am **afraid of** making rushed decisions, so I will ask for early feedback until I am **ready to** lead the key meetings alone.
+
+**Check**
+
+- Directly answers: You have been asked to lead a project for the first time. Explain what worries you and how you will prepare.
+- Uses all required chunks: afraid of, ready to, face a challenge.
+- Connects the ideas instead of giving three separate definitions.
 
 ## 04-end-of-day-recall
 
@@ -76,31 +102,44 @@ No single fixed answer. Check:
 
 ### Part B
 
-1. I need to look into why I keep using the wrong preposition.
-2. Memorizing a model answer is only a short-term solution.
-3. A common mistake is to memorize a phrase without learning its pattern.
-4. This can be explained by a lack of active recall.
-5. If a method is not working, I need to take action instead of complaining.
-6. I need to deal with my repeated mistakes one by one.
-7. Lack of review can become a serious issue after a few days.
-8. Many learners face a challenge when they try to speak without a script.
-9. A major problem with my writing is that I avoid difficult expressions.
-10. It is normal to make a mistake when you try a new structure.
+1. I need to **look into** why I keep using the wrong preposition.
+2. Memorizing a model answer is only a **short-term solution**.
+3. A **common mistake** is to memorize a phrase without learning its pattern.
+4. The battery failed early; this **can be explained by** the extreme cold.
+5. If a method is not working, I need to **take action** instead of complaining.
+6. I need to **deal with** my repeated mistakes one by one.
+7. Lack of review can become a **serious issue** after a few days.
+8. Many learners **face a challenge** when they try to speak without a script.
+9. A **major problem** with my writing is that I avoid difficult expressions.
+10. It is normal to **make a mistake** when you try a new structure.
 
 ### Part C
 
-1. My major problem is not understanding; it is recalling the phrase without hints.
-2. My slow progress can be explained by the fact that I rarely use these expressions.
-3. Collecting more material without output has become a serious issue.
-4. Before changing my plan, I need to identify the cause of my forgetting.
-5. If I do not understand the reason for the mistake, I will probably repeat it.
-6. A common mistake I made was understanding a phrase but never using it in my own sentence.
-7. I should not just move forward; I need to solve the problem that keeps slowing me down.
-8. When the same error keeps appearing, I need to look into the pattern behind it.
+1. My **major problem** is not understanding; it is recalling the phrase without hints.
+2. My slow progress **can be explained by** the fact that I rarely use these expressions.
+3. Collecting more material without output has become a **serious issue**.
+4. Before changing my plan, I need to identify the **cause of** my forgetting.
+5. If I do not understand the **reason for** the mistake, I will probably repeat it.
+6. A **common mistake** I made was understanding a phrase but never using it in my own sentence.
+7. I should not just move forward; I need to **solve the problem** that keeps slowing me down.
+8. When the same error keeps appearing, I need to **look into** the pattern behind it.
 
 ## 05-speaking-writing-output
 
-No single fixed answer. Check: clear meaning, required chunks used naturally, no Chinese word order.
+### Speaking model
+
+We keep resending missing orders, but that does not **solve the problem**. A **common mistake** is to blame the driver immediately. The **real problem** may be that labels are printed before the final address check. We need to find the **reason for** the mismatch by following several orders from checkout to delivery.
+
+### Writing model
+
+Restarting the server every afternoon is only a **short-term solution**. The slowdown **can be explained by** a process that continues using memory after each request. More frequent restarts may **result in** interrupted customer sessions, so they are not a safe **solution to** the underlying fault. The engineering team should first reproduce the memory growth in a test environment, identify the process responsible, and then release a monitored fix. Until then, support should warn users before planned restarts and track any interrupted sessions.
+
+### Self-check
+
+- The answer fits the stated audience, purpose, and register.
+- Every required chunk is grammatical and contributes real meaning.
+- The speaking second take improves one problem without becoming a memorized script.
+- The writing revision improves clarity rather than merely adding another chunk.
 
 ## 06-review
 
@@ -129,9 +168,9 @@ No single fixed answer. Check: clear meaning, required chunks used naturally, no
 
 ### D1 ch01 Part B
 
-1. The basic idea is to use chunks actively, not just recognize them.
-2. I am especially interested in expressions that I can use in both writing and speaking.
-3. I need to make an effort to use new expressions when I speak.
-4. To be honest, I understand the examples, but I still forget the phrases when I speak.
-5. I do not need a lot of new material; I need more practice with what I already have.
-6. This practice feels slow at first, but it will help me in the long run.
+1. Once you understand the **basic idea**, the daily routine is simple: read, use, recall, and review.
+2. I am especially **interested in** phrases that I can use in both writing and speaking.
+3. If I only read examples, nothing changes; I need to **make an effort** to use them in my own sentences.
+4. **To be honest**, I understand most examples, but I still forget the phrases when I speak.
+5. I do not need **a lot of** new material; I need more practice with the material I already have.
+6. The daily work feels slow, but **in the long run** it should make my English more automatic.

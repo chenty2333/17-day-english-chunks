@@ -3,32 +3,32 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: Prepare for a short presentation about your learning method.
+Question: You are preparing to brief senior managers about a delayed project. Describe the preparation.
 
 Required chunks:
-- `it is important to note that`
+- `important for`
 - `give a presentation`
-- `general rule`
+- `involved in`
 
 Your answer:
 
 
 ## Task 2
-Question: A group answer is long but does not use the required chunks. Evaluate it politely.
+Question: A venue is being considered for a public event. Explain how you would assess it.
 
 Required chunks:
-- `in terms of`
-- `in most cases`
+- `suitable for`
+- `essential to`
 - `meet a requirement`
 
 Your answer:
 
 
 ## Task 3
-Question: You missed yesterday's review. Explain what you should do without making excuses.
+Question: A client received the wrong version of a report. Explain how ownership should be handled.
 
 Required chunks:
-- `wait for`
+- `responsibility for`
 - `take responsibility`
 - `responsible for`
 
@@ -36,11 +36,11 @@ Your answer:
 
 
 ## Task 4
-Question: Explain why a daily task is appropriate for you.
+Question: A street market requires a permit. Explain the normal process and one broad rule applicants should follow.
 
 Required chunks:
-- `important for`
-- `suitable for`
-- `essential to`
+- `apply for`
+- `common practice`
+- `general rule`
 
 Your answer:

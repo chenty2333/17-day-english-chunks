@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `the main reason for sth / the main reason why`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `the main reason for sth`
@@ -23,15 +25,17 @@ The main reason for my delay was poor planning.
 
 **Natural example**
 
-The main reason I forget phrases is that I do not retrieve them often enough.
+The main reason for the delay was a missing permit, not a shortage of workers.
 
-中文：我忘记短语的主要原因是主动提取不够频繁。
+中文：延期的主要原因是缺少许可证，而不是工人不足。
 
 ## 2. approach to
 
 **Meaning:** 处理……的方法
 
 **Pattern:** `an approach to sth/doing sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,17 @@ This is a useful approach to vocabulary learning.
 
 **Natural example**
 
-My approach to learning chunks is to move from examples to controlled output and then recall.
+The city is testing a new approach to reducing congestion around schools.
 
-中文：我学习语块的方法是从例句到受控输出，再到回忆。
+中文：这座城市正在测试一种缓解学校周边拥堵的新方法。
 
 ## 3. experience with
 
 **Meaning:** ……方面的经验
 
 **Pattern:** `experience with sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,15 +79,17 @@ I have some experience with online learning.
 
 **Natural example**
 
-My experience with flashcards shows that recognition is much easier than production.
+Our experience with rooftop solar showed that installation quality matters as much as panel price.
 
-中文：我使用抽认卡的经验表明，认出来比说出来容易得多。
+中文：我们安装屋顶太阳能的经验表明，安装质量和面板价格同样重要。
 
 ## 4. understanding of
 
 **Meaning:** 对……的理解
 
 **Pattern:** `an understanding of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -98,15 +106,17 @@ A deeper understanding of grammar can support writing.
 
 **Natural example**
 
-A real understanding of a phrase includes knowing where it sounds natural.
+A clear understanding of the cancellation terms can prevent an expensive dispute.
 
-中文：真正理解一个短语包括知道它在哪些场景自然。
+中文：清楚理解取消条款可以避免代价高昂的争议。
 
 ## 5. likely to
 
 **Meaning:** 可能
 
 **Pattern:** `be likely to do sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +133,21 @@ Students are likely to forget phrases they never use.
 
 **Natural example**
 
-I am more likely to remember a chunk if I use it in a personal answer.
+Passengers are more likely to use the bus when arrivals are frequent and predictable.
 
-中文：如果我把语块用进个人回答，就更可能记住它。
+中文：班次频繁且可预测时，乘客更可能选择公交。
+
+**Usage note**
+
+Here `to` begins an infinitive: `likely to increase`. It is not a preposition in this pattern.
 
 ## 6. focused on
 
 **Meaning:** 专注于
 
 **Pattern:** `be focused on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +164,17 @@ The lesson is focused on useful writing chunks.
 
 **Natural example**
 
-A good review session is focused on weak chunks, not on everything I already know.
+The first phase is focused on repairing existing homes rather than building new offices.
 
-中文：好的复习应该专注薄弱语块，而不是已经会的全部内容。
+中文：第一阶段重点是维修现有住房，而不是新建办公楼。
 
 ## 7. suffer from
 
 **Meaning:** 遭受
 
 **Pattern:** `suffer from sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -173,15 +191,17 @@ Some students suffer from test anxiety.
 
 **Natural example**
 
-My speaking suffers from slow recall, even when I understand the topic.
+Rural hospitals often suffer from staff shortages during holiday periods.
 
-中文：即使我理解话题，我的口语也会因为回忆慢而受影响。
+中文：乡村医院在节假日期间经常面临人员短缺。
 
 ## 8. the reason why
 
 **Meaning:** ……的原因
 
 **Pattern:** `the reason why + clause`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -198,15 +218,17 @@ The reason why I practice daily is simple.
 
 **Natural example**
 
-The reason why I record myself is that speaking problems are easier to hear than to imagine.
+The reason why the library closes early is that only one employee works the evening shift.
 
-中文：我录音的原因是，口语问题听出来比想象出来更容易。
+中文：图书馆提前关门，是因为晚班只有一名员工。
 
 ## 9. the degree to which
 
 **Meaning:** ……的程度
 
 **Pattern:** `the degree to which + clause`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -223,15 +245,17 @@ The degree to which feedback helps depends on timing.
 
 **Natural example**
 
-I want to measure the degree to which speaking practice improves recall speed.
+The study examines the degree to which remote work affects collaboration across departments.
 
-中文：我想衡量口语练习在多大程度上提高回忆速度。
+中文：这项研究考察远程办公在多大程度上影响跨部门协作。
 
 ## 10. the relationship between
 
 **Meaning:** ……之间的关系
 
 **Pattern:** `the relationship between A and B`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -242,21 +266,23 @@ I want to measure the degree to which speaking practice improves recall speed.
 
 **Core example**
 
-The relationship between practice and fluency is clear.
+The study examines the relationship between rainfall and reservoir levels.
 
-中文：练习和流利度之间的关系很清楚。
+中文：这项研究考察降雨量与水库水位之间的关系。
 
 **Natural example**
 
-The relationship between review frequency and recall speed is what I want to test.
+Researchers are studying the relationship between air pollution and emergency hospital visits.
 
-中文：我想测试的是复习频率和回忆速度之间的关系。
+中文：研究人员正在研究空气污染与急诊就诊之间的关系。
 
 ## 11. the difference between
 
 **Meaning:** ……之间的区别
 
 **Pattern:** `the difference between A and B`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -273,15 +299,17 @@ The difference between knowing and using a phrase is important.
 
 **Natural example**
 
-The difference between passive knowledge and active language becomes clear when I try to speak.
+The report explains the difference between correlation and a proven causal link.
 
-中文：当我尝试说话时，被动知识和主动语言的区别就很清楚。
+中文：这份报告解释了相关性与已证实因果关系之间的区别。
 
 ## 12. in the context of
 
 **Meaning:** 在……背景下
 
 **Pattern:** `in the context of sth`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -298,15 +326,17 @@ This phrase is common in the context of academic writing.
 
 **Natural example**
 
-In the context of speaking practice, a short answer can be more useful than a perfect written paragraph.
+In the context of public health, a small average improvement can still benefit thousands of people.
 
-中文：在口语练习语境下，一个短回答可能比完美书面段落更有用。
+中文：在公共卫生背景下，平均水平的小幅改善仍可能惠及成千上万人。
 
 ## 13. in relation to
 
 **Meaning:** 关于；相对于
 
 **Pattern:** `in relation to sth`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -323,15 +353,17 @@ The issue should be discussed in relation to student needs.
 
 **Natural example**
 
-I should judge the task in relation to my goal, not in relation to how impressive it looks.
+Housing costs should be examined in relation to local income, not as an isolated figure.
 
-中文：我应该根据目标判断任务，而不是看它显得多厉害。
+中文：住房成本应结合当地收入考察，而不应只看孤立数字。
 
 ## 14. as a result of
 
 **Meaning:** 由于；作为……的结果
 
 **Pattern:** `as a result of sth`
+
+**Register:** Neutral-formal; common in organized writing.
 
 **Useful collocations**
 
@@ -348,15 +380,17 @@ As a result of daily practice, her writing became clearer.
 
 **Natural example**
 
-As a result of repeated recall, I can use several chunks without looking.
+Energy use fell as a result of better insulation and automatic lighting controls.
 
-中文：由于反复回忆，我能不看提示使用几个语块。
+中文：由于改善了隔热并采用自动照明控制，能耗下降了。
 
 ## 15. due to the fact that
 
 **Meaning:** 由于……这一事实
 
 **Pattern:** `due to the fact that + clause`
+
+**Register:** Formal but wordy; `because` is usually clearer.
 
 **Useful collocations**
 
@@ -367,21 +401,27 @@ As a result of repeated recall, I can use several chunks without looking.
 
 **Core example**
 
-The plan failed due to the fact that no one reviewed it.
+The report was delayed due to the fact that two files arrived late.
 
-中文：计划失败是因为没有人复习它。
+中文：由于两份文件迟到，这份报告被推迟了。
 
 **Natural example**
 
-My progress was slow mainly due to the fact that I rarely tested myself.
+The comparison is limited due to the fact that the two surveys used different questions.
 
-中文：我进步慢主要是因为很少自测。
+中文：由于两次调查使用了不同问题，这项比较存在局限。
+
+**Usage note**
+
+Grammatical but usually unnecessarily long. Prefer `because` unless the formal frame serves a clear purpose.
 
 ## 16. at the same time
 
 **Meaning:** 同时
 
 **Pattern:** `at the same time`
+
+**Register:** Neutral.
 
 **Useful collocations**
 
@@ -398,15 +438,17 @@ You need accuracy, but at the same time you need fluency.
 
 **Natural example**
 
-The exercises should be challenging, but at the same time they must be short enough to repeat.
+The new schedule reduces waiting time and, at the same time, gives drivers longer breaks.
 
-中文：练习应该有挑战性，但同时也必须短到能重复。
+中文：新时刻表既减少了等待时间，同时也给司机更长的休息时间。
 
 ## 17. it is widely believed that
 
 **Meaning:** 人们普遍认为
 
 **Pattern:** `it is widely believed that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -423,15 +465,21 @@ It is widely believed that practice improves fluency.
 
 **Natural example**
 
-It is widely believed that more input is always better, but output also matters.
+It is widely believed that city-center parking helps shops, although the evidence is mixed.
 
-中文：人们普遍认为输入越多越好，但输出也很重要。
+中文：人们普遍认为市中心停车位有利于商店，不过相关证据并不一致。
+
+**Usage note**
+
+Do not use as a substitute for evidence. Identify who holds the view when that information matters.
 
 ## 18. it is generally accepted that
 
 **Meaning:** 普遍认为
 
 **Pattern:** `it is generally accepted that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -448,15 +496,21 @@ It is generally accepted that feedback helps learners.
 
 **Natural example**
 
-It is generally accepted that repeated practice is necessary for long-term learning.
+It is generally accepted that clear evacuation routes reduce risk during an emergency.
 
-中文：普遍认为长期学习需要反复练习。
+中文：人们普遍认为，清晰的疏散路线能降低紧急情况下的风险。
+
+**Usage note**
+
+Use for a genuine broad consensus, not merely a familiar opinion.
 
 ## 19. it is often argued that
 
 **Meaning:** 人们经常认为
 
 **Pattern:** `it is often argued that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -473,15 +527,21 @@ It is often argued that grammar should be taught in context.
 
 **Natural example**
 
-It is often argued that learners need more authentic communication, not only exercises.
+It is often argued that remote work weakens creativity, but outcomes vary across teams.
 
-中文：人们经常认为学习者需要更多真实交流，而不只是练习题。
+中文：人们经常认为远程办公削弱创造力，但不同团队的结果并不相同。
+
+**Usage note**
+
+Introduces a debated position; follow it with attribution or a fair account of the argument when possible.
 
 ## 20. there is no doubt that
 
 **Meaning:** 毫无疑问
 
 **Pattern:** `there is no doubt that + clause`
+
+**Register:** Emphatic; use cautiously in evidence-based writing.
 
 **Useful collocations**
 
@@ -492,12 +552,21 @@ It is often argued that learners need more authentic communication, not only exe
 
 **Core example**
 
-There is no doubt that regular practice is useful.
+There is no doubt that the bridge needs repair, although the cause of the damage is uncertain.
 
-中文：毫无疑问，规律练习是有用的。
+中文：这座桥无疑需要维修，不过损坏原因仍不确定。
 
 **Natural example**
 
-There is no doubt that output is uncomfortable at first, but that is part of the process.
+There is no doubt that the flood caused severe damage, but the final cost is still uncertain.
 
-中文：毫无疑问，输出一开始不舒服，但这是过程的一部分。
+中文：毫无疑问，洪水造成了严重损害，但最终损失仍不确定。
+
+**Usage note**
+
+Very strong. In academic writing, a cautious evidence-based claim is often more appropriate.
+
+## Contrast notes
+
+- Prefer `because` to `due to the fact that` unless the longer formal frame has a purpose.
+- Avoid unattributed formulas such as `it is widely believed` when a source or named group is available.

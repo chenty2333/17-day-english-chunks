@@ -1,35 +1,33 @@
 # ch04 Speaking and Writing Output - 影响、作用与结果
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about the impact of one habit.
-Situation: You are explaining why one small daily habit can have a larger impact than it first appears.
+Topic: the consequences of a public-space change.
+Situation: Explain why removing benches from a station affects more than appearance.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `key factor`
 - `the role of`
-- `long-term effect`
+- `the importance of`
+- `the impact of`
 - `this suggests that`
-- `have an impact`
 
 ## Writing
-Write 80-120 words about the impact of one habit.
-Situation: Write a short paragraph about the impact of active recall on your English learning and what this implies for your next plan.
+Situation: Write an 80-120 word interpretation of a successful four-day workweek pilot without overstating the evidence.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `key factor`
-- `the role of`
-- `long-term effect`
-- `this suggests that`
-- `have an impact`
+- `this demonstrates that`
+- `this has implications for`
+- `this indicates that`
+- `this implies that`

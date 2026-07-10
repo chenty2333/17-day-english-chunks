@@ -4,22 +4,28 @@
 
 ### D3 ch10 Part A
 
-1. Do you happen to know whether this expression sounds too formal in casual conversation?
-2. A short daily recording is likely to improve my speaking confidence over time.
-3. My first answer was more or less correct, but it did not sound natural.
-4. I sort of understand this expression, but I cannot use it quickly yet.
-5. Using chunks in real answers may lead to faster recall in conversation.
-6. Recording myself feels kind of awkward, but it helps me notice problems.
-7. My hesitation is mainly due to slow recall, not a lack of ideas.
-8. I still pause a lot, you know, but at least I can keep speaking.
-9. When I get stuck, I can take a short break and then try the recall task again.
-10. I want these expressions to feel available, not just familiar, if that makes sense.
+1. **Do you happen to know** whether this ticket can be changed to an earlier train?
+2. Closing two entrances this weekend **is likely to** create a queue at the south gate.
+3. We **more or less** agree on the overall direction, but we still disagree about the schedule.
+4. The new office is **sort of** like a warehouse, although the natural light is better than I expected.
+5. If the refund process remains hard to find, this **may lead to** customers disputing the charge.
+6. The temporary sign is **kind of** ugly, but at least it directs people to the correct entrance.
+7. The lower average weekend speed **is mainly due to** three additional stops on the route.
+8. I may still choose the old desk, **you know**; it is scratched but extremely solid.
+9. After driving for three hours, we **took a break** and checked the route again.
+10. I want the report to sound more direct but not more certain, **if that makes sense**.
 
 ### D3 ch10 Part B
-No single fixed answer. Check:
-- The answer directly responds to: Clarify your final strategy. Explain what the point is, why review matters, and what result it may lead to.
-- It uses all required chunks: what I'm trying to say is, this may lead to, take a break.
-- It is 2-4 connected sentences, not three separate definitions.
+
+**Model answer**
+
+**The point is** that the early result justifies a larger test, not a permanent rollout. The change **may lead to** shorter waits, but **further research is needed to** determine whether the effect continues during busier months.
+
+**Check**
+
+- Directly answers: Clarify why a promising pilot should continue without claiming that success is guaranteed.
+- Uses all required chunks: further research is needed to, this may lead to, the point is.
+- Forms one short argument rather than three definitions.
 
 ### D7 ch06 Part A
 
@@ -34,9 +40,16 @@ No single fixed answer. Check:
 9. agree on
 10. connection between
 
-### D7 ch06 Parts B-C
-No single fixed answer. Check:
-- Writing responds to: Write a short dialogue-style reflection about a useful discussion. Include a question, feedback, and an agreement.
-- Speaking responds to: Have a 60-second imagined conversation with a partner. Ask a question, respond to advice, and reach a practical agreement.
-- Writing uses at least 6 suggested chunks naturally.
-- Speaking uses at least 4 suggested chunks without reading a full script.
+### D7 ch06 Part B - Writing model
+
+Residents asked to **have a conversation** after repeated deliveries woke them before six. They **raised a question** about why the company ignored the posted hours and **asked for** a later start. The company **responded to** the complaint by explaining that drivers were avoiding school traffic. Both sides **agreed on** a trial window from 9:30 to 16:00, with urgent medical deliveries exempted. They **reached an agreement** to review noise reports and missed deliveries after one month before making the schedule permanent. A named contact on each side will record exceptions so the review is based on evidence rather than memory alone.
+
+### D7 ch06 Part C - Speaking model
+
+**I see what you mean** about reliability, and I **agree with** your concern about missed deliveries. We should **think about** the total cost of delays, not just the quoted price. **What I mean is** that the expensive supplier may be better value, but I still want references and clear service terms before we switch.
+
+**Check**
+
+- Both answers fit their different situations and registers.
+- Every required chunk contributes to a connected answer.
+- The spoken answer is delivered from keywords rather than read from the model.

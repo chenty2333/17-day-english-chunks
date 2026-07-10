@@ -1,35 +1,33 @@
 # ch01 Speaking and Writing Output - 学习计划与进步
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about learning plan.
-Situation: You are talking to a tutor who thinks your plan is too vague. Explain a concrete 7-day English plan and why it can work.
+Topic: strengths and limits in a job interview.
+Situation: A recruiter asks about one strength and one weakness. Give an honest 45-60 second answer with a concrete example.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `pay attention`
-- `effective method`
-- `in the long run`
-- `set a goal`
-- `make progress`
+- `concentrate on`
+- `to be honest`
+- `good at`
+- `willing to`
 
 ## Writing
-Write 80-120 words about learning plan.
-Situation: Write a short note to your future self after one week of practice. Explain what you will do, what you will watch for, and why the method should help.
+Situation: Write an 80-120 word proposal for learning a new responsibility at work. Explain priorities, support, and the expected long-term value.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `pay attention`
-- `effective method`
+- `a lot of`
+- `able to`
+- `focus on`
 - `in the long run`
-- `set a goal`
-- `make progress`

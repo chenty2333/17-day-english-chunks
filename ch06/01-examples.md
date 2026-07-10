@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `give advice on sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `give useful advice`
@@ -23,15 +25,17 @@ My teacher gave me useful advice on writing.
 
 **Natural example**
 
-Good advice does not just tell me what is wrong; it tells me what to try next.
+A good mechanic should explain the options before giving advice on an expensive repair.
 
-中文：好的建议不只是告诉我哪里错，还会告诉我下一步试什么。
+中文：好的维修工在建议昂贵维修前，应该先解释各种选择。
 
 ## 2. have a conversation
 
 **Meaning:** 交谈
 
 **Pattern:** `have a conversation with sb about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,17 @@ I had a conversation with my tutor about my plan.
 
 **Natural example**
 
-A real conversation forces me to retrieve phrases faster than a written exercise.
+I had a difficult but useful conversation with my neighbor about the late-night noise.
 
-中文：真实对话会逼我比书面练习更快提取短语。
+中文：我和邻居就深夜噪声进行了一次困难但有用的谈话。
 
 ## 3. raise a question
 
 **Meaning:** 提出问题
 
 **Pattern:** `raise a question about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,15 +79,17 @@ This result raises a question about the old method.
 
 **Natural example**
 
-If students can pass translation tests but cannot speak, this raises a question about what the test measures.
+The sudden increase in returns raises a question about the latest manufacturing batch.
 
-中文：如果学生能通过翻译测试却不能说话，这会引出一个问题：测试到底测了什么。
+中文：退货突然增加，让人质疑最新一批产品是否有问题。
 
 ## 4. ask a question
 
 **Meaning:** 问问题
 
 **Pattern:** `ask a question about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -98,15 +106,21 @@ Do not be afraid to ask a question in class.
 
 **Natural example**
 
-A good learner does not just answer questions; they ask a question when the pattern is unclear.
+Before you agree to the loan, ask a question about every fee you do not understand.
 
-中文：好的学习者不只是回答问题，结构不清楚时也会提问。
+中文：同意贷款前，凡是不明白的费用都要问清楚。
+
+**Usage note**
+
+The thing asked is the question. Use `ask for` when requesting an object, service, or action.
 
 ## 5. reach an agreement
 
 **Meaning:** 达成一致
 
 **Pattern:** `reach an agreement on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +137,17 @@ The group reached an agreement on the final topic.
 
 **Natural example**
 
-Before we start writing, we should reach an agreement on the main point.
+After two hours of discussion, the residents and the developer reached an agreement on delivery hours.
 
-中文：开始写之前，我们应该先就主要观点达成一致。
+中文：经过两小时讨论，居民和开发商就配送时间达成了协议。
 
 ## 6. concern about
 
 **Meaning:** 对……的担忧
 
 **Pattern:** `concern about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +164,17 @@ There is growing concern about students' mental health.
 
 **Natural example**
 
-My main concern about this plan is that the daily workload may become too heavy.
+Parents expressed concern about the lack of lighting outside the school gate.
 
-中文：我对这个计划的主要担忧是每日任务量可能太重。
+中文：家长们对校门外照明不足表示担忧。
 
 ## 7. connection between
 
 **Meaning:** ……之间的联系
 
 **Pattern:** `the connection between A and B`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -173,15 +191,17 @@ There is a connection between sleep and memory.
 
 **Natural example**
 
-I can see a connection between speaking practice and faster recall.
+The audit found a connection between rushed approvals and incorrect payments.
 
-中文：我能看到口语练习和更快回忆之间的联系。
+中文：审计发现，匆忙审批和错误付款之间存在联系。
 
 ## 8. relationship between
 
 **Meaning:** ……之间的关系
 
 **Pattern:** `the relationship between A and B`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +218,17 @@ The article studies the relationship between effort and progress.
 
 **Natural example**
 
-The relationship between review and fluency becomes clearer after several recordings.
+The chart shows the relationship between outdoor temperature and electricity use.
 
-中文：几次录音之后，复习和流利度之间的关系更清楚了。
+中文：图表显示了室外温度与用电量之间的关系。
 
 ## 9. different from
 
 **Meaning:** 与……不同
 
 **Pattern:** `be different from sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -223,15 +245,17 @@ Spoken English is different from written English.
 
 **Natural example**
 
-Using a phrase in conversation is different from recognizing it on a list.
+The final product is different from the sample we approved in both color and texture.
 
-中文：在对话中使用短语和在清单上认出它完全不同。
+中文：最终产品在颜色和质地上都与我们批准的样品不同。
 
 ## 10. similar to
 
 **Meaning:** 与……相似
 
 **Pattern:** `be similar to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -248,15 +272,17 @@ This method is similar to shadowing in one way.
 
 **Natural example**
 
-The task is similar to real speaking because I have to answer without a full script.
+The symptoms are similar to a cold, but the sudden rash needs medical attention.
 
-中文：这个任务和真实口语相似，因为我必须不靠完整稿子回答。
+中文：这些症状类似感冒，但突然出现的皮疹需要就医。
 
 ## 11. agree with
 
 **Meaning:** 同意某人/观点
 
 **Pattern:** `agree with sb/sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +299,21 @@ I agree with your main point.
 
 **Natural example**
 
-I agree with the idea that examples matter, but I do not think examples alone are enough.
+I agree with your concern about cost, but delaying the repair may cost even more.
 
-中文：我同意例句很重要，但我不认为只有例句就够了。
+中文：我同意你对成本的担忧，但推迟维修可能花费更多。
+
+**Usage note**
+
+Agree with a person, opinion, or statement.
 
 ## 12. agree on
 
 **Meaning:** 就……达成一致
 
 **Pattern:** `agree on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -298,15 +330,21 @@ We need to agree on a clear plan.
 
 **Natural example**
 
-Before practicing together, we should agree on the topic and the required chunks.
+We disagree about the details, but we agree on the need for a safer entrance.
 
-中文：一起练习前，我们应该先确定主题和必用语块。
+中文：我们在细节上有分歧，但都认同需要一个更安全的入口。
+
+**Usage note**
+
+Reach the same decision about a topic, plan, price, or action.
 
 ## 13. ask for
 
 **Meaning:** 请求
 
 **Pattern:** `ask for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -323,15 +361,17 @@ You can ask for feedback after class.
 
 **Natural example**
 
-If my answer sounds unnatural, I should ask for feedback rather than repeat it blindly.
+If the bill does not match the quote, ask for a detailed explanation before paying.
 
-中文：如果我的答案听起来不自然，我应该请求反馈，而不是盲目重复。
+中文：如果账单与报价不符，付款前要索要详细说明。
 
 ## 14. respond to
 
 **Meaning:** 回应
 
 **Pattern:** `respond to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -348,15 +388,21 @@ Please respond to the question in English.
 
 **Natural example**
 
-When I respond to feedback, I should rewrite the sentence instead of just nodding.
+The company has ten working days to respond to the formal complaint.
 
-中文：回应反馈时，我应该重写句子，而不是只点头。
+中文：公司有十个工作日来回复正式投诉。
+
+**Usage note**
+
+The preposition is `to`: `respond to a question/complaint`.
 
 ## 15. talk about
 
 **Meaning:** 谈论
 
 **Pattern:** `talk about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -373,15 +419,17 @@ Today I want to talk about my study plan.
 
 **Natural example**
 
-If I can talk about a topic for one minute, the chunks are becoming more active.
+We need to talk about the budget before choosing a venue that none of us can afford.
 
-中文：如果我能围绕一个话题说一分钟，说明这些语块正在变得更主动。
+中文：在选择大家都负担不起的场地前，我们得先谈谈预算。
 
 ## 16. think about
 
 **Meaning:** 思考
 
 **Pattern:** `think about sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -398,15 +446,17 @@ Think about how you can use this phrase.
 
 **Natural example**
 
-Before checking the answer, I should think about the pattern and try to retrieve it.
+Before buying the cheapest model, think about how often you will need repairs.
 
-中文：看答案前，我应该先想结构并尝试回忆。
+中文：购买最便宜的型号前，要考虑以后需要多频繁维修。
 
 ## 17. I mean
 
 **Meaning:** 我的意思是
 
 **Pattern:** `I mean, + clarification`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -423,15 +473,17 @@ I mean, you should practice the phrase in a real sentence.
 
 **Natural example**
 
-I mean, the goal is not to sound perfect; the goal is to keep speaking.
+It was not a disaster. I mean, we lost an hour, but we still caught the train.
 
-中文：我的意思是，目标不是听起来完美，而是保持表达。
+中文：事情没有糟到不可收拾。我的意思是，虽然耽误了一小时，我们还是赶上了火车。
 
 ## 18. what I mean is
 
 **Meaning:** 我的意思是
 
 **Pattern:** `what I mean is that + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -448,15 +500,17 @@ What I mean is that examples are not enough.
 
 **Natural example**
 
-What I mean is that I need to move from understanding to actually using the phrase.
+What I mean is that a lower price does not help if the product fails after a week.
 
-中文：我的意思是，我需要从理解短语走到真正使用短语。
+中文：我的意思是，如果产品一周后就坏了，价格再低也没有用。
 
 ## 19. I see what you mean
 
 **Meaning:** 我明白你的意思
 
 **Pattern:** `I see what you mean`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -473,15 +527,17 @@ I see what you mean, but I need more examples.
 
 **Natural example**
 
-I see what you mean: the question is not whether I know the phrase, but whether I can use it.
+I see what you mean: the shortcut saves time now but creates extra work later.
 
-中文：我明白你的意思：问题不在于我是否认识短语，而在于我能否使用它。
+中文：我明白你的意思：这个捷径现在省时间，以后却会增加工作。
 
 ## 20. I get your point
 
 **Meaning:** 我明白你的观点
 
 **Pattern:** `I get your point`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -498,6 +554,11 @@ I get your point, and I agree with your suggestion.
 
 **Natural example**
 
-I get your point about keeping the tasks short, but I still need enough difficulty.
+I get your point, but customer demand is not the only factor we need to consider.
 
-中文：我明白你关于保持任务简短的观点，但我仍然需要足够难度。
+中文：我明白你的观点，但顾客需求不是我们唯一要考虑的因素。
+
+## Contrast notes
+
+- Agree `with` a person or view; agree `on` a plan, price, or decision.
+- Ask a question, but ask `for` help, advice, information, or a refund.

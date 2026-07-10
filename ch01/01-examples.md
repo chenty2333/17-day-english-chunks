@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `make a decision about sth / make a decision to do sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `make a difficult decision`
@@ -23,15 +25,17 @@ I need to make a decision about my study plan before Sunday.
 
 **Natural example**
 
-I keep collecting advice, but at some point I have to make a decision and follow one plan.
+We compared three apartments, but the shorter commute finally helped us make a decision.
 
-中文：我一直在收集建议，但总得找个时间做决定，然后执行一个计划。
+中文：我们比较了三套公寓，最后较短的通勤时间帮我们做出了决定。
 
 ## 2. make progress
 
 **Meaning:** 取得进步
 
 **Pattern:** `make progress in sth / make steady progress`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,21 @@ I have made steady progress in English writing this month.
 
 **Natural example**
 
-The change is not dramatic, but I can tell I am making progress because I pause less when I speak.
+The first few runs were painful, but by April I was making steady progress toward ten kilometers.
 
-中文：变化没有那么夸张，但我能感觉到自己在进步，因为说话时停顿少了。
+中文：最初几次跑步很痛苦，但到四月时，我已经在朝十公里稳步进步了。
+
+**Usage note**
+
+`Progress` is normally uncountable: say `make progress`, not `make a progress`.
 
 ## 3. make an effort
 
 **Meaning:** 努力
 
 **Pattern:** `make an effort to do sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,15 +83,17 @@ I will make a conscious effort to use new chunks when I speak.
 
 **Natural example**
 
-If I only read examples, nothing changes; I need to make an effort to use them in my own sentences.
+She made an effort to speak to the new neighbors instead of leaving the gathering early.
 
-中文：如果我只是看例句，什么都不会变；我得努力把它们用进自己的句子里。
+中文：她没有早早离开聚会，而是特意和新邻居聊了聊。
 
 ## 4. set a goal
 
 **Meaning:** 设定目标
 
 **Pattern:** `set a clear goal`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -98,15 +110,17 @@ I want to set a clear goal for this week's speaking practice.
 
 **Natural example**
 
-Instead of saying 'study more English,' I set a goal: record one short answer every night.
+Rather than saying we should save more, we set a goal of putting aside 2,000 yuan each month.
 
-中文：我不说“多学英语”这种空话，而是设了一个目标：每晚录一个简短回答。
+中文：我们没有只说应该多存钱，而是定下了每月存两千元的目标。
 
 ## 5. pay attention
 
 **Meaning:** 注意
 
 **Pattern:** `pay attention to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +137,21 @@ You should pay attention to the mistakes you repeat most often.
 
 **Natural example**
 
-When I review my writing, I pay special attention to verbs and prepositions.
+Before signing the lease, pay close attention to who is responsible for repairs.
 
-中文：复盘写作时，我会特别注意动词和介词。
+中文：签租约前，要特别注意维修责任由谁承担。
+
+**Usage note**
+
+Use `pay attention to + noun/-ing`; do not omit `to` before the object.
 
 ## 6. effective method
 
 **Meaning:** 有效方法
 
 **Pattern:** `an effective method for/of doing sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +168,17 @@ Writing one short paragraph a day is an effective method for improving fluency.
 
 **Natural example**
 
-For me, the most effective method is not memorizing lists but reusing phrases in real answers.
+Asking users to reproduce a bug is often a more effective method than guessing from a screenshot.
 
-中文：对我来说，最有效的方法不是背清单，而是在真实回答里反复使用短语。
+中文：让用户复现故障通常比根据截图猜测更有效。
 
 ## 7. basic idea
 
 **Meaning:** 基本想法
 
 **Pattern:** `the basic idea of sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -167,21 +189,23 @@ For me, the most effective method is not memorizing lists but reusing phrases in
 
 **Core example**
 
-The basic idea is to learn chunks through output, not just recognition.
+The basic idea behind a repair cafe is to fix useful objects instead of throwing them away.
 
-中文：基本想法是通过输出来学习语块，而不是只做到认识。
+中文：维修咖啡馆的基本理念是修好仍有用的物品，而不是把它们扔掉。
 
 **Natural example**
 
-Once you understand the basic idea, the daily routine is simple: read, use, recall, and review.
+The basic idea behind the neighborhood library is simple: residents share books they no longer need.
 
-中文：一旦理解了基本想法，每天的流程就很简单：读、用、回忆、复习。
+中文：社区图书角背后的基本想法很简单：居民分享不再需要的书。
 
 ## 8. limited time
 
 **Meaning:** 有限时间
 
 **Pattern:** `with limited time`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +222,17 @@ With limited time, I should focus on the phrases I can actually use.
 
 **Natural example**
 
-I have limited time after work, so the exercises need to be short but demanding.
+With limited time between sessions, I chose two talks instead of rushing through the whole conference.
 
-中文：下班后我的时间有限，所以练习必须短但有强度。
+中文：场次之间时间有限，我选了两场讲座，没有匆忙赶完整个会议。
 
 ## 9. available resources
 
 **Meaning:** 可用资源
 
 **Pattern:** `available resources for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -223,15 +249,17 @@ I should make better use of the available resources instead of looking for more.
 
 **Natural example**
 
-Before buying another course, I should check whether I am using the available resources well.
+The community center used its available resources to keep the cooling room open during the heat wave.
 
-中文：买另一门课之前，我应该先看看自己有没有用好手头资源。
+中文：热浪期间，社区中心利用现有资源维持了纳凉室开放。
 
 ## 10. in the long run
 
 **Meaning:** 从长远来看
 
 **Pattern:** `in the long run`
+
+**Register:** Neutral; common in discussion and general writing.
 
 **Useful collocations**
 
@@ -248,15 +276,17 @@ In the long run, active recall is more useful than rereading.
 
 **Natural example**
 
-The daily work feels slow, but in the long run it should make my English more automatic.
+Cycling takes a little longer today, but it may save me money and improve my health in the long run.
 
-中文：每天这样练感觉很慢，但长期看应该会让我的英语表达更自动。
+中文：骑车今天会多花一点时间，但长远看可能既省钱又有益健康。
 
 ## 11. need for
 
 **Meaning:** 对……的需要
 
 **Pattern:** `a need for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +303,17 @@ There is a clear need for more speaking practice.
 
 **Natural example**
 
-My hesitation in conversation shows the need for regular, low-pressure speaking tasks.
+Parents at the meeting emphasized the need for a safer crossing near the playground.
 
-中文：我对话时会犹豫，这说明我需要规律且压力较低的口语任务。
+中文：家长们在会上强调，游乐场附近需要更安全的过街设施。
 
 ## 12. opportunity for
 
 **Meaning:** ……的机会
 
-**Pattern:** `an opportunity for sth/doing sth`
+**Pattern:** `an opportunity for sth / for sb to do sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -298,15 +330,21 @@ Group work gives students an opportunity for real communication.
 
 **Natural example**
 
-A short voice message can be an opportunity for speaking practice if I use it deliberately.
+Volunteering at the festival gave local students an opportunity for hands-on event experience.
 
-中文：如果我有意识地使用，一段短语音也可以变成口语练习机会。
+中文：在节庆活动中做志愿者，让当地学生获得了实际办活动的机会。
+
+**Usage note**
+
+Use `an opportunity for + noun` or `an opportunity for sb to do sth`; `an opportunity to do sth` is also common.
 
 ## 13. good at
 
 **Meaning:** 擅长
 
 **Pattern:** `be good at sth/doing sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -323,15 +361,17 @@ She is good at explaining difficult ideas in simple language.
 
 **Natural example**
 
-I am not very good at speaking yet, but I know what I need to practice.
+Mina is good at explaining technical problems without making people feel foolish.
 
-中文：我现在口语还不太好，但我知道自己需要练什么。
+中文：米娜很擅长解释技术问题，又不会让人觉得难堪。
 
 ## 14. interested in
 
 **Meaning:** 对……感兴趣
 
 **Pattern:** `be interested in sth/doing sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -348,15 +388,17 @@ I am interested in improving my spoken English.
 
 **Natural example**
 
-I am especially interested in phrases that I can use in both writing and speaking.
+I became interested in urban history after discovering old photographs of my street.
 
-中文：我尤其想学那些写作和口语都能用的表达。
+中文：看到自己这条街的老照片后，我开始对城市史感兴趣。
 
 ## 15. willing to
 
 **Meaning:** 愿意
 
 **Pattern:** `be willing to do sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -373,15 +415,21 @@ I am willing to practice speaking for ten minutes every day.
 
 **Natural example**
 
-I am willing to sound awkward for a while if that helps me become more fluent.
+The restaurant was willing to open early for the group as long as we ordered in advance.
 
-中文：如果这能让我说得更流利，我愿意先别扭一段时间。
+中文：只要我们提前点餐，餐厅愿意为这群客人提早营业。
+
+**Usage note**
+
+Here `to` begins an infinitive, so use the base verb: `willing to revise`.
 
 ## 16. able to
 
 **Meaning:** 能够
 
 **Pattern:** `be able to do sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -398,15 +446,21 @@ After enough practice, I will be able to use these chunks naturally.
 
 **Natural example**
 
-The goal is not to recite the list; the goal is to be able to use the phrases under pressure.
+With an offline map, we were able to find the village even after losing our signal.
 
-中文：目标不是背出清单，而是在有压力时也能用出这些短语。
+中文：有了离线地图，即使手机没信号，我们也能找到那个村子。
+
+**Usage note**
+
+Here `to` begins an infinitive, so use the base verb: `able to explain`.
 
 ## 17. focus on
 
 **Meaning:** 专注于
 
 **Pattern:** `focus on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -423,15 +477,21 @@ At first, I should focus on accuracy before speed.
 
 **Natural example**
 
-If I try to fix every weakness at once, I cannot focus on the phrases that matter most.
+During the power outage, the staff focused on getting everyone out of the building safely.
 
-中文：如果我想一次解决所有弱点，就没法专注最重要的表达。
+中文：停电期间，工作人员把重点放在让所有人安全离开大楼上。
+
+**Usage note**
+
+Usually introduces the chosen priority or subject.
 
 ## 18. concentrate on
 
 **Meaning:** 集中注意力于
 
 **Pattern:** `concentrate on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -448,15 +508,21 @@ Try to concentrate on one skill at a time.
 
 **Natural example**
 
-During the recall test, I need to concentrate on meaning, not just spelling.
+I cannot concentrate on detailed work in a cafe where people are constantly coming and going.
 
-中文：做回忆测试时，我需要关注意思，而不只是拼写。
+中文：咖啡馆里人来人往，我无法专心处理细致工作。
+
+**Usage note**
+
+Often emphasizes sustained mental attention; it is not always interchangeable with `focus on`.
 
 ## 19. a lot of
 
 **Meaning:** 许多
 
 **Pattern:** `a lot of + plural/uncountable noun`
+
+**Register:** Neutral in conversation; usually replace with `many`, `much`, or a precise quantity in formal writing.
 
 **Useful collocations**
 
@@ -473,15 +539,21 @@ A lot of students know many words but cannot use them.
 
 **Natural example**
 
-I do not need a lot of new material; I need more practice with the material I already have.
+A lot of rain fell overnight, but the new drainage system kept the road open.
 
-中文：我不需要大量新材料；我需要把已有材料练得更熟。
+中文：一夜下了很多雨，不过新的排水系统让道路保持畅通。
+
+**Usage note**
+
+Takes plural count nouns or uncountable nouns: `a lot of requests`, `a lot of time`.
 
 ## 20. to be honest
 
 **Meaning:** 说实话
 
 **Pattern:** `to be honest, + clause`
+
+**Register:** Spoken; usually informal or conversational.
 
 **Useful collocations**
 
@@ -498,6 +570,11 @@ To be honest, I need more speaking practice.
 
 **Natural example**
 
-To be honest, I understand most examples, but I still forget the phrases when I speak.
+To be honest, the restaurant was beautifully designed, but the food was forgettable.
 
-中文：说实话，我能看懂大多数例句，但一开口还是会忘这些短语。
+中文：说实话，那家餐厅设计得很漂亮，但食物没什么记忆点。
+
+## Contrast notes
+
+- `focus on` selects a priority; `concentrate on` emphasizes sustained attention.
+- `make progress` is uncountable; measure it with context such as `steady progress` or `progress toward a goal`.

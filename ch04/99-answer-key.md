@@ -2,52 +2,78 @@
 
 ## 02-guided-cn-en
 
-1. The key factor is not how much I read, but how often I recall the chunks.
-2. Input is useful, but repeated output plays a key role in making expressions automatic.
-3. Using one new expression in each answer may look small, but it can make a real difference.
-4. A late review still has an impact on memory, but it is not as effective as a timely review.
-5. I cannot see the impact of review unless I track what I remember after several days.
-6. Fewer pauses in the recording indicate that the phrases are easier to recall.
-7. Forgetting the phrase the next day shows the importance of spaced review.
-8. Examples have an important role, but they cannot replace my own speaking and writing.
-9. My review method has a direct impact on whether I can use these chunks later.
-10. The questions I practice have a strong influence on what I can say later.
-11. In the long term, this practice should help useful phrases come out faster.
-12. The role of examples is to show reusable patterns, not to give me sentences to copy.
-13. If I can translate but cannot speak freely, this implies that translation practice alone is not enough.
-14. To see the effect on my speaking, I should compare recordings from different weeks.
-15. My improved fluency is the result of small daily review sessions.
-16. The final recording demonstrates that repeated recall improves fluency.
-17. The fact that spoken phrases are easier to remember suggests that output supports memory.
-18. If output improves recall, this has practical implications for how I review vocabulary.
-19. Exercises that are too long can have a negative impact because I may start avoiding them.
-20. Randomizing the exercises had a significant impact because I could not rely on the list order.
+These are model answers, not the only possible translations.
+
+1. Delivery reliability is a **key factor** when we choose a supplier.
+2. Sleep **plays a role** in recovery after exercise, along with diet.
+3. Opening ten minutes earlier could **make a difference** to commuters waiting for the first service.
+4. What **impact will the new parking rules have on** nearby residents?
+5. An evaluation of the policy must include **the impact of** the changes on small businesses.
+6. The longer queue at the north entrance **indicates that** staff are distributed unevenly.
+7. The incident shows **the importance of** regular fire drills.
+8. Clear communication plays an **important role** in maintaining client trust during a delay.
+9. We need to assess whether the new shift system will **have an impact** on employees with children.
+10. Does packaging color have an **influence on** how customers judge the taste?
+11. We do not yet know the **long-term effect** of night shifts on employees' health.
+12. The report should explain **the role of** management in handling the complaint.
+13. Three departments reported the same error, and this **implies that** the shared system may be responsible.
+14. We need to monitor the **effect of the price increase on** renewal rates.
+15. The false alarm was the **result of** two sensors failing at the same time.
+16. The pilot cut waiting times in half, and this **demonstrates that** the adjustment is effective.
+17. Most returns mention a poor fit, and this **suggests that** the sizing guide is unclear.
+18. If summer heat reduces output, this **has implications for** how the factory schedules shifts.
+19. Canceling the shuttle without warning could have a **negative impact** on employees without cars.
+20. Remote consultations have had a **significant impact** on access to care in rural areas.
 
 ## 03-guided-qa
 
 ### Task 1
-No single fixed answer. Check:
-- The answer directly responds to: Compare two review methods and explain which one affected your recall more.
-- It uses all required chunks: this indicates that, significant impact, impact on
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+The company could measure the **effect on** late arrivals and the **impact on** customer coverage. It should also examine whether manager behavior has an **influence on** who feels able to use the policy.
+
+**Check**
+
+- Directly answers: A company introduces flexible start times. Describe three ways to examine the change.
+- Uses all required chunks: influence on, effect on, impact on.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 2
-No single fixed answer. Check:
-- The answer directly responds to: Explain how a small daily habit can change your English over time.
-- It uses all required chunks: this suggests that, long-term effect, make a difference
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+One later bus could **make a difference** to hospital and restaurant workers. It would **have an impact** on anyone without a car and could have a **significant impact** on people whose shifts end after midnight.
+
+**Check**
+
+- Directly answers: A neighborhood is considering a later evening bus. Explain how the change could affect residents.
+- Uses all required chunks: significant impact, have an impact, make a difference.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 3
-No single fixed answer. Check:
-- The answer directly responds to: Discuss why output matters even if input is still useful.
-- It uses all required chunks: play a role, key factor, the role of
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+Age and general health **play a role** in recovery. Sleep also has an **important role**, while access to follow-up care may be the **key factor** for some patients.
+
+**Check**
+
+- Directly answers: Explain why two patients with the same treatment may recover at different speeds.
+- Uses all required chunks: play a role, important role, key factor.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 4
-No single fixed answer. Check:
-- The answer directly responds to: Explain what your result means for future learning plans.
-- It uses all required chunks: the importance of, this implies that, this has implications for
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+A **negative impact** may be higher street temperatures in summer. That could become a **long-term effect** of the policy, while reduced walking may be another **result of** losing shade.
+
+**Check**
+
+- Directly answers: A town replaces public trees with more parking. Discuss possible consequences over time.
+- Uses all required chunks: long-term effect, negative impact, result of.
+- Connects the ideas instead of giving three separate definitions.
 
 ## 04-end-of-day-recall
 
@@ -76,31 +102,44 @@ No single fixed answer. Check:
 
 ### Part B
 
-1. This implies that I need more output practice.
-2. This has implications for how I design future practice.
-3. I want to measure the effect on my speaking fluency.
-4. Too much passive review can have a negative impact on motivation.
-5. The role of feedback is to show me what to fix next.
-6. A small daily review can make a real difference to fluency.
-7. Daily habits have a strong influence on learning results.
-8. The impact of sleep on learning is easy to underestimate.
-9. Regular review has a significant impact on recall.
-10. This demonstrates that small habits can change results.
+1. The lock is undamaged; this **implies that** someone may have used a key.
+2. Most customers now pay by phone; this **has implications for** how new branches are designed.
+3. The new schedule had a clear **effect on** waiting times.
+4. Too much passive review can have a **negative impact** on motivation.
+5. **The role of** feedback is to show me what to fix next.
+6. A small daily review can **make a real difference** to fluency.
+7. Daily habits have a strong **influence on** learning results.
+8. **The impact of** sleep on learning is easy to underestimate.
+9. Regular review has a **significant impact** on recall.
+10. Two independent teams reproduced the error; this **demonstrates that** the fault is not local.
 
 ### Part C
 
-1. To see the effect on my speaking, I should compare recordings from different weeks.
-2. Fewer pauses in the recording indicate that the phrases are easier to recall.
-3. The key factor is not how much I read, but how often I recall the chunks.
-4. If output improves recall, this has practical implications for how I review vocabulary.
-5. Input is useful, but repeated output plays a key role in making expressions automatic.
-6. A late review still has an impact on memory, but it is not as effective as a timely review.
-7. The role of examples is to show reusable patterns, not to give me sentences to copy.
-8. I cannot see the impact of review unless I track what I remember after several days.
+1. To see the **effect on** my speaking, I should compare recordings from different weeks.
+2. Fewer pauses in the recording **indicate that** the phrases are easier to recall.
+3. Spring rainfall will be a **key factor** in this year's harvest.
+4. If output improves recall, this **has practical implications for** how I review vocabulary.
+5. Price affects the choice, but after-sales support also **plays a role**.
+6. A late review still has an **impact on** memory, but it is not as effective as a timely review.
+7. **The role of** examples is to show reusable patterns, not to give me sentences to copy.
+8. I cannot see **the impact of** review unless I track what I remember after several days.
 
 ## 05-speaking-writing-output
 
-No single fixed answer. Check: clear meaning, required chunks used naturally, no Chinese word order.
+### Speaking model
+
+**The impact of** removing the benches is greatest for older passengers and people with limited mobility. **The role of** seating is not decorative; it lets people wait safely. Complaints from these groups show **the importance of** consulting users before redesigning a station. This **suggests that** some benches should be restored while access routes remain clear.
+
+### Writing model
+
+During the pilot, output remained stable while sick days fell. This **indicates that** fewer office hours did not reduce performance in the participating teams. The smoother handovers provide another useful result. This **demonstrates that** clearer planning can replace some meeting time. This **implies that** working hours and productivity are not always directly linked. The trial was small, but this **has implications for** how the company designs future flexibility policies and measures results. A larger pilot should compare teams with different workloads before the policy becomes company-wide.
+
+### Self-check
+
+- The answer fits the stated audience, purpose, and register.
+- Every required chunk is grammatical and contributes real meaning.
+- The speaking second take improves one problem without becoming a memorized script.
+- The writing revision improves clarity rather than merely adding another chunk.
 
 ## 06-review
 
@@ -129,28 +168,34 @@ No single fixed answer. Check: clear meaning, required chunks used naturally, no
 
 ### D1 ch03 Part B
 
-1. The results show that I can recall more chunks without hints after four review rounds.
-2. This answer is a good example of progress because the chunk sounds natural.
-3. The findings suggest that recording short answers helps my fluency.
-4. One good answer is not strong evidence; I need to perform better several times.
-5. My improvement is supported by the recordings, where I pause less than before.
-6. Old recordings give evidence of both improvement and remaining problems.
+1. After four review rounds, **the results show that** I can use more chunks without hints.
+2. A short answer can be a good **example of** progress if it uses the phrase without forcing it.
+3. My small experiment is not perfect, but **the findings suggest that** recording answers helps fluency.
+4. One good answer is encouraging, but it is not **strong evidence** of stable progress.
+5. I feel more fluent now, and this **is supported by** the fact that I pause less.
+6. My old recordings are useful because they show **evidence of** both progress and repeated problems.
 
 ### D3 ch01 Part A
 
-1. I need to make an effort to use new expressions when I speak.
-2. I do not need a lot of new material; I need more practice with what I already have.
-3. I am especially interested in expressions that I can use in both writing and speaking.
-4. The goal is not to recite the list, but to be able to use the phrases when I need them.
-5. The basic idea is to use chunks actively, not just recognize them.
-6. Even a short voice message can be an opportunity for real speaking practice.
-7. During recall, I need to concentrate on meaning, not just spelling.
-8. For me, the most effective method is to reuse these chunks in real answers.
-9. I have limited time each day, so the exercises need to be short but effective.
-10. Before looking for another course, I should make better use of the available resources.
+1. The host **made an effort** to include people attending the event for the first time.
+2. The old drive contains **a lot of** photos but has no reliable backup.
+3. If you are **interested in** old buildings, there is a free walking tour on Saturday.
+4. After the update, users are **able to** export a full year of records at once.
+5. The **basic idea** of the booking system is to prioritize urgent needs rather than serve everyone strictly in arrival order.
+6. Running the conference temporarily created an **opportunity for** her to demonstrate her organizational skills.
+7. Workers must **concentrate on** every small variation when assembling precision parts.
+8. Sending customers live delivery updates is an **effective method** for reducing repeated inquiries.
+9. We have **limited time** left in the interview, so let us discuss the most important project experience first.
+10. After the storm blocked the road, the rescue team reorganized its **available resources**.
 
 ### D3 ch01 Part B
-No single fixed answer. Check:
-- The answer directly responds to: You are three days into the plan. Explain what is working, what still feels hard, and what you will adjust next.
-- It uses all required chunks: make progress, effective method, in the long run.
-- It is 2-4 connected sentences, not three separate definitions.
+
+**Model answer**
+
+The group should **make a decision** based on safety and likely use, not appearance alone. It should **focus on** clearing the unsafe path and adding seating because those changes will matter most **in the long run**.
+
+**Check**
+
+- Directly answers: A volunteer group has one weekend and a small budget to improve a neglected courtyard. Explain how it should choose priorities.
+- Uses all required chunks: focus on, make a decision, in the long run.
+- Forms one short argument rather than three definitions.

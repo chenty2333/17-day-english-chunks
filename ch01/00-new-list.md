@@ -15,7 +15,7 @@ Use this file only for preview. Do not treat it as the main exercise.
 | 9 | `available resources` | 可用资源 | available resources for sth |
 | 10 | `in the long run` | 从长远来看 | in the long run |
 | 11 | `need for` | 对……的需要 | a need for sth |
-| 12 | `opportunity for` | ……的机会 | an opportunity for sth/doing sth |
+| 12 | `opportunity for` | ……的机会 | an opportunity for sth / for sb to do sth |
 | 13 | `good at` | 擅长 | be good at sth/doing sth |
 | 14 | `interested in` | 对……感兴趣 | be interested in sth/doing sth |
 | 15 | `willing to` | 愿意 | be willing to do sth |

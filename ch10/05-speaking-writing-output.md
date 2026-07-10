@@ -1,35 +1,33 @@
 # ch10 Speaking and Writing Output - 口语衔接与最终总结
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about your final review strategy.
-Situation: You are giving your final 17-day learning strategy. Keep it natural, clarify your point, and summarize why review matters.
+Topic: giving an approximate update in conversation.
+Situation: Give a natural progress update on an apartment renovation and respond when the listener summarizes it.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `this may lead to`
-- `take a break`
-- `the point is`
-- `what I'm trying to say is`
-- `this highlights the importance of`
+- `pretty much`
+- `kind of`
+- `more or less`
+- `that makes sense`
 
 ## Writing
-Write 80-120 words about your final review strategy.
-Situation: Write a final reflection on how spaced review and output practice may lead to more automatic English use.
+Situation: Write an 80-120 word research-style conclusion about a six-month public-transport pilot.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
+- `further research is needed to`
 - `this may lead to`
-- `take a break`
-- `the point is`
-- `what I'm trying to say is`
+- `wide range`
 - `this highlights the importance of`

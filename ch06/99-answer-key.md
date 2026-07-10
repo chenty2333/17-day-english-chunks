@@ -2,52 +2,78 @@
 
 ## 02-guided-cn-en
 
-1. In a real conversation, I have to recall expressions faster.
-2. I see what you mean: the point is not recognizing the phrase, but using it.
-3. When I respond to feedback, I should revise the sentence instead of just saying I understand.
-4. I agree with the idea that examples are important, but I do not think examples alone are enough.
-5. Before the group starts writing, we should reach an agreement on the main point.
-6. After several recordings, I can see the relationship between review and fluency more clearly.
-7. What I mean is that I cannot stop at understanding; I need to actually use the phrase.
-8. I can see a connection between speaking practice and faster recall.
-9. When my sentence sounds unnatural, I should ask for feedback instead of repeating it blindly.
-10. I mean, the goal is not to be perfect; it is to keep speaking.
-11. I get your point about short tasks, but they still need to be challenging.
-12. Good advice should not only point out the mistake; it should tell me what to try next.
-13. My concern about this plan is that the daily workload may become too heavy.
-14. If I can talk about a topic for one minute using these chunks, they are becoming active.
-15. If I can translate but cannot speak, this raises a question about what the exercise measures.
-16. When the pattern is unclear, I should ask a question instead of guessing.
-17. This exercise is similar to real speaking because I cannot write a full script first.
-18. Before we practice together, we should agree on the topic and the required chunks.
-19. Before checking the answer, I should think about the pattern and try to recall it.
-20. Using a phrase in conversation is different from recognizing it on a list.
+These are model answers, not the only possible translations.
+
+1. The manager should **have a conversation** with the night staff before changing the schedule.
+2. **I see what you mean** about taking the early train, but leaving at five is too early for the children.
+3. The person in charge should **respond to** a safety concern with a clear next step.
+4. I **agree with** the designer's main point, but the home page is still too crowded.
+5. Both sides need to **reach an agreement** on the price and repair duties before signing the contract.
+6. The study examines **the relationship between** job autonomy and employee retention.
+7. **What I mean is** that we should postpone the event, not cancel it.
+8. The police are investigating a possible **connection between** the two online scams.
+9. I will **ask for** another room because the air conditioner did not work all night.
+10. I do not mean the plan is impossible. **I mean**, we cannot finish it this month.
+11. **I get your point**: you are not against the repair; you just want a full quote first.
+12. When a friend asks about quitting a job, I understand the situation before I **give advice**.
+13. My main **concern about** the move is how long the service will be interrupted, not the cost.
+14. The doctor asked me to **talk about** when the pain started and when it was worst.
+15. Higher rent without better maintenance **raises a question** about where the money is going.
+16. I will **ask a question** about the working hours if the interviewer does not explain them.
+17. This scam is **similar to** the one reported last month.
+18. The client and the contractor must **agree on** the acceptance criteria before work begins.
+19. When moving, **think about** commuting and local services as well as rent.
+20. Managing a remote team is **different from** leading everyone in the same office.
 
 ## 03-guided-qa
 
 ### Task 1
-No single fixed answer. Check:
-- The answer directly responds to: A partner gives you feedback that your answer sounds unnatural. Respond constructively.
-- It uses all required chunks: give advice, I see what you mean, respond to
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+You are right to **give advice** before the risk becomes urgent. I **agree with** your recommendation, and I share your **concern about** releasing without a complete payment test.
+
+**Check**
+
+- Directly answers: A colleague recommends delaying a launch because testing is incomplete. Respond thoughtfully.
+- Uses all required chunks: give advice, agree with, concern about.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 2
-No single fixed answer. Check:
-- The answer directly responds to: You notice that translation practice and speaking practice are not the same. Explain the difference.
-- It uses all required chunks: different from, what I mean is, similar to
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+Renting is **different from** buying because it avoids a large initial cost. It is **similar to** buying in that maintenance still matters, and **the relationship between** usage and total cost should guide the choice.
+
+**Check**
+
+- Directly answers: Compare renting and buying a work vehicle without claiming they are completely unrelated.
+- Uses all required chunks: different from, relationship between, similar to.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 3
-No single fixed answer. Check:
-- The answer directly responds to: Ask for clarification when a phrase pattern is unclear.
-- It uses all required chunks: ask for, I get your point, ask a question
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+The timing **raises a question** about the update. I would **ask a question** about which users are affected and then test the possible **connection between** the new version and the complaints.
+
+**Check**
+
+- Directly answers: A sudden increase in complaints appears after a software update. Explain how a meeting should begin.
+- Uses all required chunks: ask a question, connection between, raise a question.
+- Connects the ideas instead of giving three separate definitions.
 
 ### Task 4
-No single fixed answer. Check:
-- The answer directly responds to: You and a partner need to choose one practice topic. Discuss how to decide.
-- It uses all required chunks: reach an agreement, have a conversation, agree on
-- It has 2-4 controlled sentences.
+
+**Model answer**
+
+The team leads should **have a conversation** about workload and response times. Once they **agree on** the facts, they can **reach an agreement** that shares weekend coverage fairly.
+
+**Check**
+
+- Directly answers: Two teams disagree about who should cover weekend support. Explain how they could settle it.
+- Uses all required chunks: reach an agreement, have a conversation, agree on.
+- Connects the ideas instead of giving three separate definitions.
 
 ## 04-end-of-day-recall
 
@@ -76,31 +102,44 @@ No single fixed answer. Check:
 
 ### Part B
 
-1. Spoken English is different from written English.
-2. I had a conversation with my tutor about my plan.
-3. This method is similar to shadowing in one way.
-4. You can ask for feedback after class.
-5. We need to agree on a clear plan.
-6. What I mean is that examples are not enough.
-7. There is growing concern about students' mental health.
-8. Think about how you can use this phrase.
-9. There is a connection between sleep and memory.
-10. My teacher gave me useful advice on writing.
+1. Spoken English is **different from** written English.
+2. I **had a conversation** with my tutor about my plan.
+3. This method is **similar to** shadowing in one way.
+4. You can **ask for** feedback after class.
+5. We need to **agree on** a clear plan.
+6. **What I mean is** that examples are not enough.
+7. There is growing **concern about** students' mental health.
+8. **Think about** how you can use this phrase.
+9. There is a **connection between** sleep and memory.
+10. My teacher **gave me useful advice** on writing.
 
 ### Part C
 
-1. Before checking the answer, I should think about the pattern and try to recall it.
-2. What I mean is that I cannot stop at understanding; I need to actually use the phrase.
-3. I mean, the goal is not to be perfect; it is to keep speaking.
-4. Good advice should not only point out the mistake; it should tell me what to try next.
-5. If I can talk about a topic for one minute using these chunks, they are becoming active.
-6. Using a phrase in conversation is different from recognizing it on a list.
-7. Before we practice together, we should agree on the topic and the required chunks.
-8. My concern about this plan is that the daily workload may become too heavy.
+1. Before checking the answer, I should **think about** the pattern and try to recall it.
+2. **What I mean is** that I cannot stop at understanding; I need to actually use the phrase.
+3. **I mean**, the goal is not to be perfect; it is to keep speaking.
+4. The technician **gave me useful advice** on checking the heating system before each winter.
+5. If I can **talk about** a topic for one minute using these chunks, they are becoming active.
+6. Using a phrase in conversation is **different from** recognizing it on a list.
+7. Before we practice together, we should **agree on** the topic and the required chunks.
+8. My main **concern about** the menu is that allergens are not clearly marked.
 
 ## 05-speaking-writing-output
 
-No single fixed answer. Check: clear meaning, required chunks used naturally, no Chinese word order.
+### Speaking model
+
+**I see what you mean**; the music would make it difficult to sleep. You are right to **ask for** another room. Let me **respond to** the request by checking the quiet side of the building. **I mean**, I cannot promise a larger room, but I can make sure it is away from the event space.
+
+### Writing model
+
+**I get your point**: the sales team has already promised the date to the client. We still need to **talk about** the testing risk before treating that date as fixed. **What I mean is** that a smaller release may protect both commitments. Please **think about** which two features the client needs immediately, and I will ask engineering what can be tested safely by Friday. This would protect the client relationship, give engineering a realistic commitment, and prevent the same disagreement next week.
+
+### Self-check
+
+- The answer fits the stated audience, purpose, and register.
+- Every required chunk is grammatical and contributes real meaning.
+- The speaking second take improves one problem without becoming a memorized script.
+- The writing revision improves clarity rather than merely adding another chunk.
 
 ## 06-review
 
@@ -129,28 +168,34 @@ No single fixed answer. Check: clear meaning, required chunks used naturally, no
 
 ### D1 ch05 Part B
 
-1. If I apply for an English program, I need to explain my learning goals clearly.
-2. In terms of daily practice, a small task I can finish is better than a perfect plan I avoid.
-3. A one-minute answer is suitable for daily practice because it is short but demanding.
-4. As a general rule, do not force a chunk into a sentence if it does not support the meaning.
-5. In most cases, a short but accurate answer is better than a long and messy one.
-6. It should be noted that the final result depends on both accuracy and recall speed.
+1. If I **apply for** an English program, I need to explain my learning goals clearly.
+2. **In terms of** daily practice, a short task that I finish is better than a perfect plan I avoid.
+3. A 60-second answer is **suitable for** daily practice because it is short but demanding.
+4. A useful **general rule** is to use a phrase only when it supports the meaning.
+5. **In most cases**, a short answer with accurate chunks is better than a long answer full of mistakes.
+6. **It should be noted that** my final score depends on both accuracy and recall speed.
 
 ### D3 ch03 Part A
 
-1. The findings suggest that recording short answers helps my fluency.
-2. My improvement is supported by the recordings, where I pause less than before.
-3. One good answer is not strong evidence; I need to perform better several times.
-4. After reviewing this week's mistakes, I can draw a conclusion about my weakest area.
-5. My review should be based on what I failed to recall, not on what feels easy.
-6. The recording gives clear evidence that I pause less than I did last week.
-7. When I am unsure about usage, I should check a reliable source instead of guessing.
-8. This is consistent with my experience: phrases I have used are easier to remember.
-9. Taken together, these findings suggest that I should reread less and recall more.
-10. This answer is a good example of progress because the chunk sounds natural.
+1. **The findings suggest that** limited promotion opportunities matter more to employees than low pay.
+2. The researchers believe the new coating is more durable, and this **is supported by** six months of field testing.
+3. The same result from several independent laboratories provides **strong evidence**.
+4. We should not **draw a conclusion** from the results before considering who did not answer the survey.
+5. Repair priorities should be **based on** safety risk, not on who complains the loudest.
+6. The crack growing every week is **clear evidence** that the problem is continuing.
+7. Use a **reliable source** from a hospital or qualified pharmacist when checking drug interactions.
+8. The lower number of evening orders **is consistent with** the data from the same period last year.
+9. **Taken together, these findings suggest that** the intersection needs to be redesigned.
+10. The converted warehouse is a good **example of** an old industrial building being reused.
 
 ### D3 ch03 Part B
-No single fixed answer. Check:
-- The answer directly responds to: You are checking whether your method is working. Explain what evidence you would trust and what conclusion you can draw.
-- It uses all required chunks: strong evidence, the findings suggest that, draw a conclusion.
-- It is 2-4 connected sentences, not three separate definitions.
+
+**Model answer**
+
+Sales records should **provide evidence** from normal weekdays as well as the opening weekend. Customer counts must also come from a **reliable source** before management can **draw a conclusion** about expanding the trial.
+
+**Check**
+
+- Directly answers: A one-week shop trial appears successful. Explain what evidence is needed before expansion.
+- Uses all required chunks: draw a conclusion, reliable source, provide evidence.
+- Forms one short argument rather than three definitions.

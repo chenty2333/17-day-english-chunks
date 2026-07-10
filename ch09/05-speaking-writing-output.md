@@ -1,35 +1,33 @@
 # ch09 Speaking and Writing Output - 原因、比较与学术背景
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about why a method works or fails.
-Situation: You are explaining the main reason your previous study method did not work and how your new approach is different.
+Topic: explaining a policy trade-off aloud.
+Situation: Discuss a proposed city-center delivery fee. Explain a cause, a trade-off, and your level of confidence.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `main reason`
-- `at the same time`
-- `as a result of`
-- `approach to`
+- `in relation to`
 - `there is no doubt that`
+- `as a result of`
+- `at the same time`
 
 ## Writing
-Write 80-120 words about why a method works or fails.
-Situation: Write an academic-style paragraph comparing passive recognition and active use in language learning.
+Situation: Write an 80-120 word academic-style paragraph about remote work and collaboration, including careful attribution and a limitation.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `main reason`
-- `at the same time`
-- `as a result of`
-- `approach to`
-- `there is no doubt that`
+- `due to the fact that`
+- `it is often argued that`
+- `it is generally accepted that`
+- `it is widely believed that`

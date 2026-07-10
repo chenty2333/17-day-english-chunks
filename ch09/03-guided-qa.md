@@ -3,44 +3,44 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: Describe your learning method in a more academic style.
+Question: A manager is preparing a contract negotiation. Explain what knowledge and preparation matter.
 
 Required chunks:
-- `as a result of`
-- `at the same time`
-- `approach to`
+- `understanding of`
+- `focused on`
+- `experience with`
 
 Your answer:
 
 
 ## Task 2
-Question: Explain why you forget phrases even after reading many examples.
+Question: A city wants more people to use buses. Explain a plausible strategy and the condition most likely to matter.
 
 Required chunks:
 - `likely to`
+- `approach to`
 - `main reason`
-- `the reason why`
 
 Your answer:
 
 
 ## Task 3
-Question: Compare passive recognition and active use.
+Question: A report studies heat and hospital visits. Explain how the issue should be framed.
 
 Required chunks:
+- `the relationship between`
+- `the degree to which`
 - `in the context of`
-- `the difference between`
-- `understanding of`
 
 Your answer:
 
 
 ## Task 4
-Question: Make a cautious general claim about language learning.
+Question: Compare staffing pressure in a rural clinic and a large city hospital.
 
 Required chunks:
-- `it is generally accepted that`
-- `it is often argued that`
-- `there is no doubt that`
+- `the reason why`
+- `suffer from`
+- `the difference between`
 
 Your answer:

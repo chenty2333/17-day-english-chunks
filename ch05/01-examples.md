@@ -8,6 +8,8 @@ Read each example aloud. Then change one noun or verb phrase and say the sentenc
 
 **Pattern:** `take responsibility for sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `take responsibility for sth`
@@ -23,15 +25,17 @@ Students should take responsibility for their own learning.
 
 **Natural example**
 
-If I miss a review, I should take responsibility and restart instead of blaming the schedule.
+The supplier took responsibility for the damaged goods and replaced them without an argument.
 
-中文：如果我漏了复习，我应该负责并重新开始，而不是怪计划。
+中文：供应商为损坏的货物承担了责任，并直接进行了更换。
 
 ## 2. meet a requirement
 
 **Meaning:** 满足要求
 
 **Pattern:** `meet a requirement for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -48,15 +52,17 @@ This answer does not meet the requirement because it uses too few chunks.
 
 **Natural example**
 
-A long answer is not enough if it fails to meet the requirement of using the target phrases.
+The apartment meets the safety requirement, but it still needs better ventilation.
 
-中文：如果没有使用目标短语，答案再长也不算满足要求。
+中文：这套公寓符合安全要求，但仍需要改善通风。
 
 ## 3. give a presentation
 
 **Meaning:** 做展示；做报告
 
 **Pattern:** `give a presentation about/on sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -73,9 +79,9 @@ I need to give a short presentation on my learning plan.
 
 **Natural example**
 
-Before I give a presentation, I practice the opening several times so I do not freeze.
+Nora will give a presentation on the survey results at Friday's board meeting.
 
-中文：做展示之前，我会把开头练几遍，避免卡住。
+中文：诺拉将在周五的董事会上介绍调查结果。
 
 ## 4. common practice
 
@@ -83,10 +89,12 @@ Before I give a presentation, I practice the opening several times so I do not f
 
 **Pattern:** `a common practice in sth`
 
+**Register:** Neutral; usable in speech and writing.
+
 **Useful collocations**
 
 - `a common practice in sth`
-- `standard common practice`
+- `standard practice`
 - `be common practice`
 - `a common practice among sb`
 
@@ -98,15 +106,21 @@ Peer review is a common practice in writing classes.
 
 **Natural example**
 
-It is common practice to check sources before using an academic phrase.
+It is common practice in the lab to label a sample before moving to the next one.
 
-中文：使用学术表达前先查来源是常见做法。
+中文：在实验室里，先给样本贴标签再处理下一个是常见做法。
+
+**Usage note**
+
+Both `it is common practice to ...` and `a common practice is to ...` are possible; do not say `a standard common practice`.
 
 ## 5. general rule
 
 **Meaning:** 一般规则
 
 **Pattern:** `as a general rule`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -123,15 +137,17 @@ As a general rule, clear sentences are better than long sentences.
 
 **Natural example**
 
-A useful general rule is to use a phrase only when it supports the meaning.
+As a general rule, the museum does not lend fragile objects to traveling exhibitions.
 
-中文：一个有用的一般规则是：只有当短语服务于意思时才使用它。
+中文：一般来说，博物馆不会把易损展品借给巡回展览。
 
 ## 6. responsibility for
 
 **Meaning:** 对……的责任
 
 **Pattern:** `responsibility for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -148,15 +164,21 @@ I have responsibility for the speaking part of the project.
 
 **Natural example**
 
-In a group task, responsibility for the final answer should be shared, not left to one person.
+Responsibility for approving refunds rests with the duty manager, not the cashier.
 
-中文：小组任务中，最终答案的责任应该共同承担，而不是丢给一个人。
+中文：批准退款的责任在值班经理，而不在收银员。
+
+**Usage note**
+
+A noun phrase: `responsibility for checking`. Compare the adjective phrase `responsible for checking`.
 
 ## 7. responsible for
 
 **Meaning:** 负责
 
 **Pattern:** `be responsible for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -173,15 +195,21 @@ Each member is responsible for one part of the project.
 
 **Natural example**
 
-I am responsible for checking whether my answer actually uses the required chunks.
+The facilities team is responsible for checking the emergency exits every month.
 
-中文：我负责检查自己的答案是否真的用了指定语块。
+中文：设施团队负责每月检查紧急出口。
+
+**Usage note**
+
+Use for a duty or cause: `responsible for approvals`, `responsible for the delay`.
 
 ## 8. involved in
 
 **Meaning:** 参与
 
 **Pattern:** `be involved in sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -198,15 +226,17 @@ More students should be involved in class discussions.
 
 **Natural example**
 
-If I am involved in a real discussion, I remember the phrase better than if I only read it.
+Everyone involved in the hiring decision must declare any personal connection to a candidate.
 
-中文：如果我参与真实讨论，我会比只阅读时更容易记住短语。
+中文：所有参与招聘决定的人都必须申报与候选人的私人关系。
 
 ## 9. suitable for
 
 **Meaning:** 适合
 
 **Pattern:** `be suitable for sb/sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -223,15 +253,17 @@ This exercise is suitable for beginners who need controlled output.
 
 **Natural example**
 
-A 60-second answer is suitable for daily practice because it is short but demanding.
+The trail is beautiful, but it is not suitable for young children after heavy rain.
 
-中文：60 秒回答适合日常练习，因为它短但有强度。
+中文：这条步道很美，但大雨后不适合年幼儿童。
 
 ## 10. essential to
 
 **Meaning:** 对……必不可少
 
 **Pattern:** `be essential to sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -248,15 +280,21 @@ Clear structure is essential to academic writing.
 
 **Natural example**
 
-Regular recall is essential to turning passive phrases into active language.
+Accurate timestamps are essential to reconstructing what happened during the outage.
 
-中文：规律回忆对于把被动认识的短语变成主动表达至关重要。
+中文：准确的时间戳对于还原停机期间发生的情况至关重要。
+
+**Usage note**
+
+Common before a noun or `-ing` form: `essential to safety`, `essential to rebuilding trust`.
 
 ## 11. important for
 
 **Meaning:** 对……重要
 
 **Pattern:** `be important for sth/sb`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -273,15 +311,21 @@ Feedback is important for language learners.
 
 **Natural example**
 
-Short daily tasks are important for me because I can actually finish them.
+Regular movement is especially important for people who work at a desk all day.
 
-中文：短小的每日任务对我很重要，因为我真的能完成。
+中文：规律活动对整天伏案工作的人尤其重要。
+
+**Usage note**
+
+Often highlights who benefits or the purpose: `important for children`, `important for safety`.
 
 ## 12. apply for
 
 **Meaning:** 申请
 
 **Pattern:** `apply for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -298,15 +342,17 @@ She wants to apply for a summer program.
 
 **Natural example**
 
-If I apply for an English program, I need to explain my learning goals clearly.
+The neighborhood group plans to apply for a grant to restore the old playground.
 
-中文：如果我要申请英语项目，就需要清楚说明学习目标。
+中文：社区小组计划申请一笔资金来修复旧游乐场。
 
 ## 13. pay for
 
 **Meaning:** 支付
 
 **Pattern:** `pay for sth`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -323,15 +369,17 @@ Students should not have to pay for every learning resource.
 
 **Natural example**
 
-Before I pay for another course, I should use the materials I already have.
+The warranty covers the motor, but we still have to pay for delivery and installation.
 
-中文：买另一门课之前，我应该先用好已有材料。
+中文：保修涵盖电机，但配送和安装仍需我们付费。
 
 ## 14. wait for
 
 **Meaning:** 等待
 
 **Pattern:** `wait for sth/sb`
+
+**Register:** Neutral; usable in speech and writing.
 
 **Useful collocations**
 
@@ -348,15 +396,17 @@ Do not wait for perfect grammar before speaking.
 
 **Natural example**
 
-If I wait for complete confidence, I will never start speaking.
+We should not wait for another accident before replacing the broken light.
 
-中文：如果我等到完全有信心才开始说，就永远不会开始。
+中文：我们不该等到再次发生事故才更换坏掉的灯。
 
 ## 15. in terms of
 
 **Meaning:** 就……而言
 
 **Pattern:** `in terms of sth`
+
+**Register:** Neutral-formal.
 
 **Useful collocations**
 
@@ -373,15 +423,17 @@ In terms of writing, accuracy matters more than speed at first.
 
 **Natural example**
 
-In terms of daily practice, a short task that I finish is better than a perfect plan I avoid.
+In terms of total cost, repairing the old lift is only slightly cheaper than replacing it.
 
-中文：就日常练习而言，一个能完成的小任务比一个会逃避的完美计划更好。
+中文：就总成本而言，维修旧电梯只比更换便宜一点。
 
 ## 16. with respect to
 
 **Meaning:** 关于；就……而言
 
 **Pattern:** `with respect to sth`
+
+**Register:** Formal.
 
 **Useful collocations**
 
@@ -398,15 +450,17 @@ With respect to grammar, your sentence is correct.
 
 **Natural example**
 
-With respect to speaking, the main issue is speed of recall, not understanding.
+With respect to data security, the proposal still leaves two important questions unanswered.
 
-中文：就口语而言，主要问题是回忆速度，而不是理解。
+中文：就数据安全而言，这份提案仍有两个重要问题没有回答。
 
 ## 17. with regard to
 
 **Meaning:** 关于
 
 **Pattern:** `with regard to sth`
+
+**Register:** Formal, especially in correspondence.
 
 **Useful collocations**
 
@@ -423,15 +477,17 @@ With regard to speaking, confidence is important.
 
 **Natural example**
 
-With regard to this method, the key is to review before the phrase disappears completely.
+With regard to your refund request, we need a copy of the original receipt.
 
-中文：关于这个方法，关键是在短语彻底忘掉之前复习。
+中文：关于您的退款申请，我们需要原始收据的副本。
 
 ## 18. it is important to note that
 
 **Meaning:** 需要注意的是
 
 **Pattern:** `it is important to note that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -448,15 +504,17 @@ It is important to note that fluency takes time.
 
 **Natural example**
 
-It is important to note that using a phrase once does not mean I have mastered it.
+It is important to note that the quoted price does not include taxes or delivery.
 
-中文：需要注意的是，用过一次短语并不等于掌握了它。
+中文：需要注意的是，报价不包含税费和配送费。
 
 ## 19. it should be noted that
 
 **Meaning:** 应该指出的是
 
 **Pattern:** `it should be noted that + clause`
+
+**Register:** Academic/formal.
 
 **Useful collocations**
 
@@ -473,15 +531,17 @@ It should be noted that the sample size is small.
 
 **Natural example**
 
-It should be noted that my final score depends on both accuracy and recall speed.
+It should be noted that the figures are estimates rather than final audited totals.
 
-中文：应该指出的是，我的最终表现取决于准确性和回忆速度。
+中文：应当指出，这些数字是估算值，并非最终审计数据。
 
 ## 20. in most cases
 
 **Meaning:** 在大多数情况下
 
 **Pattern:** `in most cases`
+
+**Register:** Neutral-formal.
 
 **Useful collocations**
 
@@ -498,6 +558,11 @@ In most cases, simple sentences are clearer.
 
 **Natural example**
 
-In most cases, a short answer with accurate chunks is better than a long answer full of mistakes.
+In most cases, a damaged card can be replaced at the service desk in a few minutes.
 
-中文：大多数情况下，一个准确使用语块的短回答比错误很多的长回答更好。
+中文：大多数情况下，损坏的卡可以在服务台几分钟内换好。
+
+## Contrast notes
+
+- Use the noun `responsibility for` and the adjective `responsible for`.
+- `With respect to` and `with regard to` are formal frames; direct wording is often better in ordinary conversation.

@@ -3,40 +3,40 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: A partner gives you feedback that your answer sounds unnatural. Respond constructively.
+Question: A colleague recommends delaying a launch because testing is incomplete. Respond thoughtfully.
 
 Required chunks:
 - `give advice`
-- `I see what you mean`
-- `respond to`
+- `agree with`
+- `concern about`
 
 Your answer:
 
 
 ## Task 2
-Question: You notice that translation practice and speaking practice are not the same. Explain the difference.
+Question: Compare renting and buying a work vehicle without claiming they are completely unrelated.
 
 Required chunks:
 - `different from`
-- `what I mean is`
+- `relationship between`
 - `similar to`
 
 Your answer:
 
 
 ## Task 3
-Question: Ask for clarification when a phrase pattern is unclear.
+Question: A sudden increase in complaints appears after a software update. Explain how a meeting should begin.
 
 Required chunks:
-- `ask for`
-- `I get your point`
 - `ask a question`
+- `connection between`
+- `raise a question`
 
 Your answer:
 
 
 ## Task 4
-Question: You and a partner need to choose one practice topic. Discuss how to decide.
+Question: Two teams disagree about who should cover weekend support. Explain how they could settle it.
 
 Required chunks:
 - `reach an agreement`

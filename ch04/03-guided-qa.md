@@ -3,44 +3,44 @@
 Answer each question in 2-4 sentences. Use every required chunk.
 
 ## Task 1
-Question: Compare two review methods and explain which one affected your recall more.
+Question: A company introduces flexible start times. Describe three ways to examine the change.
 
 Required chunks:
-- `this indicates that`
-- `significant impact`
+- `influence on`
+- `effect on`
 - `impact on`
 
 Your answer:
 
 
 ## Task 2
-Question: Explain how a small daily habit can change your English over time.
+Question: A neighborhood is considering a later evening bus. Explain how the change could affect residents.
 
 Required chunks:
-- `this suggests that`
-- `long-term effect`
+- `significant impact`
+- `have an impact`
 - `make a difference`
 
 Your answer:
 
 
 ## Task 3
-Question: Discuss why output matters even if input is still useful.
+Question: Explain why two patients with the same treatment may recover at different speeds.
 
 Required chunks:
 - `play a role`
+- `important role`
 - `key factor`
-- `the role of`
 
 Your answer:
 
 
 ## Task 4
-Question: Explain what your result means for future learning plans.
+Question: A town replaces public trees with more parking. Discuss possible consequences over time.
 
 Required chunks:
-- `the importance of`
-- `this implies that`
-- `this has implications for`
+- `long-term effect`
+- `negative impact`
+- `result of`
 
 Your answer:

@@ -1,35 +1,33 @@
 # ch06 Speaking and Writing Output - 讨论、提问与协商
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about a useful discussion.
-Situation: You and a study partner disagree about how to practice. Discuss the issue politely and reach a practical agreement.
+Topic: responding to a service complaint.
+Situation: Role-play a calm response to a hotel guest requesting another room because of noise.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `raise a question`
-- `agree on`
-- `respond to`
 - `I see what you mean`
-- `have a conversation`
+- `I mean`
+- `ask for`
+- `respond to`
 
 ## Writing
-Write 80-120 words about a useful discussion.
-Situation: Write a short dialogue-style response to feedback on your English answer, showing that you understand and will revise it.
+Situation: Write an 80-120 word dialogue-style follow-up after two departments disagree about a deadline.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `raise a question`
-- `agree on`
-- `respond to`
-- `I see what you mean`
-- `have a conversation`
+- `what I mean is`
+- `I get your point`
+- `talk about`
+- `think about`

@@ -3,81 +3,81 @@
 Translate the meaning, not the Chinese wording. You are told which chunk to use, so the goal is accurate, natural English.
 
 1. Use `taken together, these findings suggest that`.
-   - 中文: 综合这些结果，我应该少看几遍，多做无提示回忆。
-   - English: 
+   - 中文: 把问卷、访谈和退货数据放在一起看，产品说明显然需要简化。
+   - English:
 
 2. Use `provide evidence`.
-   - 中文: 我不能只说方法有效，得拿自己的输出变化来证明。
-   - English: 
+   - 中文: 要申报这笔费用，除了说明情况还得提交证明。
+   - English:
 
 3. Use `there is little evidence that`.
-   - 中文: 只抄例句好像没有明显改善我的口语。
-   - English: 
+   - 中文: 目前几乎没有证据能证明延长会议会带来更好的决定。
+   - English:
 
 4. Use `strong evidence`.
-   - 中文: 一次说得好不够，连续几次都更顺才算有力证据。
-   - English: 
+   - 中文: 一个月内客流持续增加，比开业当天排长队更能说明问题。
+   - English:
 
 5. Use `look at`.
-   - 中文: 仔细看自己的答案后，我能发现哪些短语还不会主动用。
-   - English: 
+   - 中文: 先比较去年的电费，再判断新空调到底省不省电。
+   - English:
 
 6. Use `evidence of`.
-   - 中文: 旧录音能看出我哪里进步了，也能看出问题还在哪。
-   - English: 
+   - 中文: 连续三个季度的订单增长，说明市场正在恢复。
+   - English:
 
 7. Use `refer to`.
-   - 中文: 我可以看例句找结构，但不能直接照搬。
-   - English: 
+   - 中文: 地图上的虚线是什么意思，可以看右下角的图例。
+   - English:
 
 8. Use `the fact that`.
-   - 中文: 我能看懂但说不出来，这说明光认识还不够。
-   - English: 
+   - 中文: 三位候选人都拒绝了这份工作，说明条件可能需要调整。
+   - English:
 
 9. Use `valuable information`.
-   - 中文: 错题不是单纯失败，它能告诉我下一步该练什么。
-   - English: 
+   - 中文: 维护记录能告诉工程师哪种零件最容易先坏。
+   - English:
 
 10. Use `this is consistent with`.
-   - 中文: 结果和我的感受一致：真正用过的表达更不容易忘。
-   - English: 
+   - 中文: 这次温度变化和过去几次设备过热时的记录相符。
+   - English:
 
 11. Use `based on`.
-   - 中文: 我应该根据回忆失败的地方安排复习，而不是只看容易的内容。
-   - English: 
+   - 中文: 是否更换这根管道，应该看检查结果，而不是看它用了多久。
+   - English:
 
 12. Use `the results show that`.
-   - 中文: 四轮复习后，我无提示能想起的短语明显更多。
-   - English: 
+   - 中文: 试运行数据显示，大多数顾客更愿意使用自助退款。
+   - English:
 
 13. Use `clear evidence`.
-   - 中文: 录音里能明显听出来，我比上周卡得少了。
-   - English: 
+   - 中文: 连续六个月的数据都显示早高峰更拥堵，证据已经很明确。
+   - English:
 
 14. Use `there is evidence that`.
-   - 中文: 我的记录说明，把短语用进回答比只看例句更有效。
-   - English: 
+   - 中文: 一些数据表明，夜间照明改善后，这条路上的事故变少了。
+   - English:
 
 15. Use `this is supported by`.
-   - 中文: 我说得更顺不是错觉，录音里停顿确实少了。
-   - English: 
+   - 中文: 我们认为新标识更容易看懂，用户测试也支持这个判断。
+   - English:
 
 16. Use `draw a conclusion`.
-   - 中文: 看完这一周错题，我大概能判断自己最容易错哪里。
-   - English: 
+   - 中文: 两版页面只测试了一天，现在还不能判断哪版更好。
+   - English:
 
 17. Use `the idea that`.
-   - 中文: 这套练习的核心不是多看，而是通过输出把短语变成自己的。
-   - English: 
+   - 中文: 有人觉得增加车道就一定能缓解拥堵，但数据并不支持。
+   - English:
 
 18. Use `the findings suggest that`.
-   - 中文: 虽然样本很小，但结果看起来说明录音练习有帮助。
-   - English: 
+   - 中文: 访谈结果说明，弹性排班比免费零食更能提高员工满意度。
+   - English:
 
 19. Use `reliable source`.
-   - 中文: 我不确定用法时，不能靠直译猜，要查可靠来源。
-   - English: 
+   - 中文: 出发前别只看网友留言，去官方时刻表确认末班车。
+   - English:
 
 20. Use `example of`.
-   - 中文: 如果短语用得不生硬，这个回答就能说明我在进步。
+   - 中文: 这个付款页面步骤少、提示清楚，是简洁设计的好例子。
    - English:

@@ -1,35 +1,33 @@
 # ch05 Speaking and Writing Output - 责任、要求与正式表达
 
-The goal is not to use every new chunk. The goal is to use several chunks in one coherent answer.
+Speaking and writing use different chunks because they train different registers and decisions.
 
 ## Speaking
-Topic: Talk about responsibility in a project.
-Situation: You are in a group project. Explain what you are responsible for and what the final answer must include.
+Topic: cost and timing in a client conversation.
+Situation: Explain to a client what is included in a repair quote, what is not, and when work can begin.
 
 Rules:
-- Speak for 45-60 seconds.
-- Prepare only 3 keywords, not a full script.
-- Use at least 4 required chunks.
+- Give a first take of 45-60 seconds from 3 keywords, not a script.
+- Listen once and note one wording or fluency problem.
+- Give a second take without restarting for small mistakes.
+- Use every required chunk naturally.
 
 Required chunks:
-- `responsible for`
-- `in most cases`
-- `meet a requirement`
-- `take responsibility`
+- `pay for`
 - `in terms of`
+- `with regard to`
+- `wait for`
 
 ## Writing
-Write 80-120 words about responsibility in a project.
-Situation: Write a formal note about the requirements of a good daily practice task and why the task is suitable for you.
+Situation: Write an 80-120 word formal note comparing two survey results and stating their limitations.
 
 Rules:
-- Use at least 5 required chunks.
-- Keep sentences controlled and clear.
-- Underline or mark the chunks you used.
+- Write 80-120 words for the stated audience and purpose.
+- Use every required chunk naturally.
+- Mark the chunks, then revise one sentence for clarity or register.
 
 Required chunks:
-- `responsible for`
 - `in most cases`
-- `meet a requirement`
-- `take responsibility`
-- `in terms of`
+- `it is important to note that`
+- `with respect to`
+- `it should be noted that`
